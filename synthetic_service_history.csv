@@ -1,0 +1,506 @@
+Vehicle_ID,Vehicle_Model,Visit_Number,Service_Date,Odometer_KM,Component,Service_Event,Data_Source
+SYN_BIKE_0001,BEAT SPORTY CBS,1,2024-12-04,35500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0002,BEAT SPORTY CW,1,2024-06-19,31500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0002,BEAT SPORTY CW,2,2024-07-03,32000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0002,BEAT SPORTY CW,3,2025-06-25,44500,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0002,BEAT SPORTY CW,3,2025-06-25,44500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0002,BEAT SPORTY CW,3,2025-06-25,44500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0003,BEAT SPORTY CBS ISS DELUXE,1,2025-07-15,47500,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0003,BEAT SPORTY CBS ISS DELUXE,1,2025-07-15,47500,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0003,BEAT SPORTY CBS ISS DELUXE,1,2025-07-15,47500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0004,VARIO 125 CBS,1,2024-08-28,35000,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0004,VARIO 125 CBS,2,2024-09-11,35500,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0004,VARIO 125 CBS,2,2024-09-11,35500,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0004,VARIO 125 CBS,3,2025-04-07,43000,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0004,VARIO 125 CBS,4,2025-05-18,44500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0004,VARIO 125 CBS,4,2025-05-18,44500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0004,VARIO 125 CBS,4,2025-05-18,44500,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0005,BEAT SPORTY CBS ISS,1,2024-05-03,25000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0005,BEAT SPORTY CBS ISS,2,2024-09-17,29000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0005,BEAT SPORTY CBS ISS,2,2024-09-17,29000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0006,VARIO 150,1,2023-03-03,3500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0006,VARIO 150,1,2023-03-03,3500,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0006,VARIO 150,2,2024-03-02,6500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0006,VARIO 150,2,2024-03-02,6500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0006,VARIO 150,2,2024-03-02,6500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0007,PCX 160 CBS,1,2022-05-16,1500,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0007,PCX 160 CBS,2,2023-02-11,4500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0007,PCX 160 CBS,2,2023-02-11,4500,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0007,PCX 160 CBS,3,2023-06-26,6000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0007,PCX 160 CBS,4,2024-05-08,9500,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0007,PCX 160 CBS,4,2024-05-08,9500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0007,PCX 160 CBS,4,2024-05-08,9500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0007,PCX 160 CBS,5,2024-11-04,11500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0007,PCX 160 CBS,5,2024-11-04,11500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0007,PCX 160 CBS,6,2024-12-19,12000,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0007,PCX 160 CBS,6,2024-12-19,12000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0008,VARIO 125 CBS ISS,1,2024-10-30,39500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0008,VARIO 125 CBS ISS,1,2024-10-30,39500,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0008,VARIO 125 CBS ISS,2,2025-01-17,42500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0008,VARIO 125 CBS ISS,3,2025-02-12,43500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0008,VARIO 125 CBS ISS,3,2025-02-12,43500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0008,VARIO 125 CBS ISS,3,2025-02-12,43500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0008,VARIO 125 CBS ISS,4,2025-05-14,47000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0008,VARIO 125 CBS ISS,4,2025-05-14,47000,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0008,VARIO 125 CBS ISS,5,2025-06-10,48000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0008,VARIO 125 CBS ISS,5,2025-06-10,48000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0008,VARIO 125 CBS ISS,5,2025-06-10,48000,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0008,VARIO 125 CBS ISS,6,2025-07-06,49000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0008,VARIO 125 CBS ISS,6,2025-07-06,49000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0008,VARIO 125 CBS ISS,6,2025-07-06,49000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0009,BEAT STREET,1,2024-07-30,37000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0009,BEAT STREET,2,2024-12-05,42000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0009,BEAT STREET,3,2025-02-19,45000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0009,BEAT STREET,3,2025-02-19,45000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0009,BEAT STREET,3,2025-02-19,45000,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0009,BEAT STREET,4,2025-08-03,51500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0009,BEAT STREET,4,2025-08-03,51500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0009,BEAT STREET,5,2025-09-11,53000,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0009,BEAT STREET,5,2025-09-11,53000,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0009,BEAT STREET,5,2025-09-11,53000,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0010,BEAT FI CW,1,2022-08-22,1000,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0010,BEAT FI CW,2,2023-08-07,2500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0011,NEW SCOOPY PRESTIGE,1,2024-10-23,38500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0011,NEW SCOOPY PRESTIGE,1,2024-10-23,38500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0011,NEW SCOOPY PRESTIGE,1,2024-10-23,38500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0011,NEW SCOOPY PRESTIGE,2,2024-11-19,39500,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0011,NEW SCOOPY PRESTIGE,2,2024-11-19,39500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0011,NEW SCOOPY PRESTIGE,2,2024-11-19,39500,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0011,NEW SCOOPY PRESTIGE,3,2025-02-07,42500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0011,NEW SCOOPY PRESTIGE,3,2025-02-07,42500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0011,NEW SCOOPY PRESTIGE,4,2025-08-13,49500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0011,NEW SCOOPY PRESTIGE,5,2025-08-26,50000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0011,NEW SCOOPY PRESTIGE,6,2025-10-18,52000,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0011,NEW SCOOPY PRESTIGE,6,2025-10-18,52000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0012,NEW VARIO 150,1,2022-07-30,3000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0012,NEW VARIO 150,1,2022-07-30,3000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0012,NEW VARIO 150,1,2022-07-30,3000,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0012,NEW VARIO 150,2,2022-09-02,3500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0012,NEW VARIO 150,3,2022-10-08,4000,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0012,NEW VARIO 150,4,2023-09-23,9000,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0012,NEW VARIO 150,4,2023-09-23,9000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0012,NEW VARIO 150,4,2023-09-23,9000,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0012,NEW VARIO 150,5,2024-05-25,12500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0012,NEW VARIO 150,5,2024-05-25,12500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0012,NEW VARIO 150,6,2025-06-14,18000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0013,NEW PCX 150 CBS,1,2023-07-30,11500,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0013,NEW PCX 150 CBS,1,2023-07-30,11500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0013,NEW PCX 150 CBS,1,2023-07-30,11500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0013,NEW PCX 150 CBS,2,2023-10-13,13000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0013,NEW PCX 150 CBS,3,2025-01-30,22500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0013,NEW PCX 150 CBS,3,2025-01-30,22500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0013,NEW PCX 150 CBS,3,2025-01-30,22500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0014,REVO FIT,1,2022-03-24,1000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0014,REVO FIT,2,2022-07-25,2500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0014,REVO FIT,3,2022-11-26,4000,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0014,REVO FIT,3,2022-11-26,4000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0014,REVO FIT,4,2025-05-20,15000,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0014,REVO FIT,4,2025-05-20,15000,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0015,BEAT STREET CBS,1,2024-08-30,20500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0015,BEAT STREET CBS,1,2024-08-30,20500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0015,BEAT STREET CBS,1,2024-08-30,20500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0015,BEAT STREET CBS,2,2025-04-01,25000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0016,PCX 160 ABS,1,2022-07-04,2500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0016,PCX 160 ABS,1,2022-07-04,2500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0016,PCX 160 ABS,1,2022-07-04,2500,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0016,PCX 160 ABS,2,2024-03-21,11000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0016,PCX 160 ABS,2,2024-03-21,11000,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0016,PCX 160 ABS,2,2024-03-21,11000,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0016,PCX 160 ABS,3,2025-03-24,16000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0016,PCX 160 ABS,3,2025-03-24,16000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0016,PCX 160 ABS,3,2025-03-24,16000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0017,ALL NEW SCOOPY STYLISH,1,2022-06-18,1500,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0017,ALL NEW SCOOPY STYLISH,1,2022-06-18,1500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0017,ALL NEW SCOOPY STYLISH,2,2022-08-13,2000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0017,ALL NEW SCOOPY STYLISH,2,2022-08-13,2000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0017,ALL NEW SCOOPY STYLISH,3,2025-03-22,10500,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0017,ALL NEW SCOOPY STYLISH,3,2025-03-22,10500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0017,ALL NEW SCOOPY STYLISH,3,2025-03-22,10500,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0018,NEW VARIO 125 CBS,1,2023-10-28,14500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0018,NEW VARIO 125 CBS,2,2024-10-29,22500,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0018,NEW VARIO 125 CBS,2,2024-10-29,22500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0018,NEW VARIO 125 CBS,2,2024-10-29,22500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0019,VARIO 160 CBS,1,2024-04-20,24000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0019,VARIO 160 CBS,1,2024-04-20,24000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0019,VARIO 160 CBS,2,2024-08-03,27000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0019,VARIO 160 CBS,2,2024-08-03,27000,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0019,VARIO 160 CBS,2,2024-08-03,27000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0019,VARIO 160 CBS,3,2024-10-29,29500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0019,VARIO 160 CBS,3,2024-10-29,29500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0019,VARIO 160 CBS,3,2024-10-29,29500,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0019,VARIO 160 CBS,4,2024-12-21,31000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0019,VARIO 160 CBS,5,2025-03-18,33500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0019,VARIO 160 CBS,5,2025-03-18,33500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0019,VARIO 160 CBS,5,2025-03-18,33500,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0020,NEW SCOOPY STYLISH,1,2024-03-02,13000,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0020,NEW SCOOPY STYLISH,1,2024-03-02,13000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0020,NEW SCOOPY STYLISH,1,2024-03-02,13000,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0022,NEW VARIO TECHNO PGM FI,1,2023-01-09,2000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0022,NEW VARIO TECHNO PGM FI,1,2023-01-09,2000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0022,NEW VARIO TECHNO PGM FI,1,2023-01-09,2000,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0022,NEW VARIO TECHNO PGM FI,2,2023-07-15,3000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0022,NEW VARIO TECHNO PGM FI,3,2024-04-20,4500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0022,NEW VARIO TECHNO PGM FI,3,2024-04-20,4500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0022,NEW VARIO TECHNO PGM FI,3,2024-04-20,4500,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0023,ALL NEW SCOOPY SPORTY,1,2024-09-27,42500,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0023,ALL NEW SCOOPY SPORTY,1,2024-09-27,42500,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0023,ALL NEW SCOOPY SPORTY,2,2024-12-06,45500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0023,ALL NEW SCOOPY SPORTY,2,2024-12-06,45500,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0024,GENIO CBS,1,2024-10-07,35000,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0024,GENIO CBS,2,2025-01-01,38000,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0024,GENIO CBS,2,2025-01-01,38000,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0025,BEAT CW FI MMC,1,2025-01-27,42500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0025,BEAT CW FI MMC,2,2025-02-23,43500,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0025,BEAT CW FI MMC,2,2025-02-23,43500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0027,SCOOPY FI,1,2024-04-20,16500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0029,SCOOPY ESP,1,2025-04-25,48000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0029,SCOOPY ESP,2,2025-10-06,54500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0029,SCOOPY ESP,2,2025-10-06,54500,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0030,BEAT FI SW,1,2023-10-16,3500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0030,BEAT FI SW,1,2023-10-16,3500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0030,BEAT FI SW,1,2023-10-16,3500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0030,BEAT FI SW,2,2024-01-17,4000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0030,BEAT FI SW,2,2024-01-17,4000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0030,BEAT FI SW,2,2024-01-17,4000,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0030,BEAT FI SW,3,2025-07-30,7000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0030,BEAT FI SW,3,2025-07-30,7000,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0030,BEAT FI SW,3,2025-07-30,7000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0032,GENIO CBS ISS,1,2024-08-08,18000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0032,GENIO CBS ISS,1,2024-08-08,18000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0032,GENIO CBS ISS,1,2024-08-08,18000,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0033,NEW SCOOPY FASHION,1,2025-03-20,26000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0033,NEW SCOOPY FASHION,1,2025-03-20,26000,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0033,NEW SCOOPY FASHION,1,2025-03-20,26000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0034,BEAT SPORTY,1,2024-06-07,20000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0034,BEAT SPORTY,1,2024-06-07,20000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0034,BEAT SPORTY,2,2024-11-10,23500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0034,BEAT SPORTY,2,2024-11-10,23500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0034,BEAT SPORTY,3,2025-04-15,27000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0034,BEAT SPORTY,3,2025-04-15,27000,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0034,BEAT SPORTY,4,2025-05-07,27500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0034,BEAT SPORTY,5,2025-05-29,28000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0034,BEAT SPORTY,5,2025-05-29,28000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0034,BEAT SPORTY,5,2025-05-29,28000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0035,NEW BEAT CAST WHEEL,1,2022-07-13,2000,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0035,NEW BEAT CAST WHEEL,1,2022-07-13,2000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0035,NEW BEAT CAST WHEEL,1,2022-07-13,2000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0035,NEW BEAT CAST WHEEL,2,2023-12-26,7500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0035,NEW BEAT CAST WHEEL,2,2023-12-26,7500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0035,NEW BEAT CAST WHEEL,3,2024-02-12,8000,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0035,NEW BEAT CAST WHEEL,4,2024-10-10,10500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0035,NEW BEAT CAST WHEEL,5,2025-06-09,13000,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0036,BEAT FI CBS,1,2025-10-19,57000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0037,SUPRA X 125 CW MMC,1,2024-12-11,26500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0037,SUPRA X 125 CW MMC,1,2024-12-11,26500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0037,SUPRA X 125 CW MMC,1,2024-12-11,26500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0037,SUPRA X 125 CW MMC,2,2025-05-22,30500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0037,SUPRA X 125 CW MMC,3,2025-10-11,34000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0037,SUPRA X 125 CW MMC,3,2025-10-11,34000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0038,VARIO 160 ABS,1,2024-12-19,36000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0038,VARIO 160 ABS,1,2024-12-19,36000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0038,VARIO 160 ABS,2,2025-01-18,37000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0039,VARIO FI,1,2023-12-02,13500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0040,PCX160 CBS,1,2024-07-27,33500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0040,PCX160 CBS,2,2025-04-05,42500,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0040,PCX160 CBS,2,2025-04-05,42500,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0040,PCX160 CBS,3,2025-06-14,45000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0040,PCX160 CBS,3,2025-06-14,45000,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0040,PCX160 CBS,3,2025-06-14,45000,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0040,PCX160 CBS,4,2025-07-26,46500,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0040,PCX160 CBS,4,2025-07-26,46500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0040,PCX160 CBS,5,2025-10-04,49000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0040,PCX160 CBS,5,2025-10-04,49000,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0041,VARIO 125 CBS MMC,1,2024-08-28,39500,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0041,VARIO 125 CBS MMC,1,2024-08-28,39500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0041,VARIO 125 CBS MMC,2,2025-03-12,47500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0041,VARIO 125 CBS MMC,2,2025-03-12,47500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0041,VARIO 125 CBS MMC,2,2025-03-12,47500,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0041,VARIO 125 CBS MMC,3,2025-07-13,52500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0041,VARIO 125 CBS MMC,3,2025-07-13,52500,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0041,VARIO 125 CBS MMC,3,2025-07-13,52500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0041,VARIO 125 CBS MMC,4,2025-08-31,54500,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0041,VARIO 125 CBS MMC,4,2025-08-31,54500,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0041,VARIO 125 CBS MMC,4,2025-08-31,54500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0043,VARIO 125 CBS-ISS MMC,1,2023-11-10,8000,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0043,VARIO 125 CBS-ISS MMC,1,2023-11-10,8000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0045,VARIO CAST WHEEL,1,2022-11-22,5000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0045,VARIO CAST WHEEL,2,2024-08-02,14500,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0045,VARIO CAST WHEEL,2,2024-08-02,14500,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0045,VARIO CAST WHEEL,2,2024-08-02,14500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0045,VARIO CAST WHEEL,3,2025-08-27,20500,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0046,ADV160 CBS,1,2024-07-12,30000,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0046,ADV160 CBS,1,2024-07-12,30000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0046,ADV160 CBS,1,2024-07-12,30000,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0046,ADV160 CBS,2,2024-08-11,31000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0046,ADV160 CBS,2,2024-08-11,31000,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0046,ADV160 CBS,3,2024-11-12,34000,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0046,ADV160 CBS,3,2024-11-12,34000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0046,ADV160 CBS,4,2024-12-28,35500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0046,ADV160 CBS,4,2024-12-28,35500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0046,ADV160 CBS,5,2025-04-15,39000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0046,ADV160 CBS,5,2025-04-15,39000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0046,ADV160 CBS,5,2025-04-15,39000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0046,ADV160 CBS,6,2025-07-16,42000,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0046,ADV160 CBS,6,2025-07-16,42000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0046,ADV160 CBS,6,2025-07-16,42000,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0047,BEAT,1,2025-07-22,25500,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0047,BEAT,1,2025-07-22,25500,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0047,BEAT,1,2025-07-22,25500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0048,VARIO TECHNO 125 CBS ISS,1,2024-12-12,45000,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0048,VARIO TECHNO 125 CBS ISS,1,2024-12-12,45000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0048,VARIO TECHNO 125 CBS ISS,2,2025-08-09,55000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0048,VARIO TECHNO 125 CBS ISS,2,2025-08-09,55000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0048,VARIO TECHNO 125 CBS ISS,2,2025-08-09,55000,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0049,SCOOPY,1,2024-09-06,24500,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0049,SCOOPY,2,2024-12-16,27000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0049,SCOOPY,2,2024-12-16,27000,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0050,SUPRA X 125 R DD,1,2025-08-09,39500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0050,SUPRA X 125 R DD,1,2025-08-09,39500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0051,SUPRA X 125 HELM IN FI,1,2022-03-17,1000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0051,SUPRA X 125 HELM IN FI,2,2022-09-22,3500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0051,SUPRA X 125 HELM IN FI,2,2022-09-22,3500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0051,SUPRA X 125 HELM IN FI,3,2023-06-14,7000,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0051,SUPRA X 125 HELM IN FI,3,2023-06-14,7000,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0051,SUPRA X 125 HELM IN FI,3,2023-06-14,7000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0051,SUPRA X 125 HELM IN FI,4,2023-12-20,9500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0051,SUPRA X 125 HELM IN FI,5,2025-08-17,17500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0051,SUPRA X 125 HELM IN FI,5,2025-08-17,17500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0052,VARIO TECHNO 125 FI CBS,1,2025-08-09,47000,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0052,VARIO TECHNO 125 FI CBS,1,2025-08-09,47000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0052,VARIO TECHNO 125 FI CBS,1,2025-08-09,47000,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0052,VARIO TECHNO 125 FI CBS,2,2025-10-18,49500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0052,VARIO TECHNO 125 FI CBS,2,2025-10-18,49500,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0053,ADV150 CBS,1,2023-08-12,10500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0053,ADV150 CBS,2,2023-12-02,12500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0053,ADV150 CBS,2,2023-12-02,12500,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0053,ADV150 CBS,2,2023-12-02,12500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0053,ADV150 CBS,3,2024-08-10,17000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0053,ADV150 CBS,4,2025-09-06,24000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0053,ADV150 CBS,4,2025-09-06,24000,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0054,VARIO 110 CBS,1,2023-03-01,5000,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0056,VARIO TECHNO NON CBS,1,2025-02-03,37500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0056,VARIO TECHNO NON CBS,1,2025-02-03,37500,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0057,VARIO TECHNO 125 FI ISS,1,2023-06-29,10500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0057,VARIO TECHNO 125 FI ISS,2,2023-07-25,11000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0057,VARIO TECHNO 125 FI ISS,2,2023-07-25,11000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0057,VARIO TECHNO 125 FI ISS,2,2023-07-25,11000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0057,VARIO TECHNO 125 FI ISS,3,2023-10-11,12500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0057,VARIO TECHNO 125 FI ISS,4,2025-01-19,21500,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0057,VARIO TECHNO 125 FI ISS,4,2025-01-19,21500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0057,VARIO TECHNO 125 FI ISS,5,2025-06-24,24500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0057,VARIO TECHNO 125 FI ISS,5,2025-06-24,24500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0057,VARIO TECHNO 125 FI ISS,5,2025-06-24,24500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0059,VARIO 125 CBS ISS SP,1,2023-06-17,9500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0059,VARIO 125 CBS ISS SP,2,2023-07-15,10000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0059,VARIO 125 CBS ISS SP,2,2023-07-15,10000,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0059,VARIO 125 CBS ISS SP,2,2023-07-15,10000,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0059,VARIO 125 CBS ISS SP,3,2024-01-27,13500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0059,VARIO 125 CBS ISS SP,3,2024-01-27,13500,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0059,VARIO 125 CBS ISS SP,4,2024-04-20,15000,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0059,VARIO 125 CBS ISS SP,4,2024-04-20,15000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0059,VARIO 125 CBS ISS SP,5,2025-06-14,22500,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0059,VARIO 125 CBS ISS SP,5,2025-06-14,22500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0059,VARIO 125 CBS ISS SP,6,2025-09-06,24000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0060,SPACY CW HELM IN FI,1,2023-04-23,7500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0060,SPACY CW HELM IN FI,1,2023-04-23,7500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0060,SPACY CW HELM IN FI,1,2023-04-23,7500,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0060,SPACY CW HELM IN FI,2,2023-09-29,10000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0060,SPACY CW HELM IN FI,3,2025-01-18,17500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0061,NEW VARIO 125 CBS ISS,1,2024-11-06,42000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0061,NEW VARIO 125 CBS ISS,1,2024-11-06,42000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0061,NEW VARIO 125 CBS ISS,2,2025-03-22,47500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0061,NEW VARIO 125 CBS ISS,2,2025-03-22,47500,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0061,NEW VARIO 125 CBS ISS,3,2025-07-24,52500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0061,NEW VARIO 125 CBS ISS,3,2025-07-24,52500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0062,ADV160 ABS,1,2024-04-23,26500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0062,ADV160 ABS,2,2024-12-17,34000,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0062,ADV160 ABS,2,2024-12-17,34000,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0062,ADV160 ABS,2,2024-12-17,34000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0063,NEW VARIO,1,2025-06-22,38500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0063,NEW VARIO,1,2025-06-22,38500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0063,NEW VARIO,2,2025-09-12,41000,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0063,NEW VARIO,2,2025-09-12,41000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0063,NEW VARIO,2,2025-09-12,41000,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0064,CRF150L,1,2024-01-09,14500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0064,CRF150L,1,2024-01-09,14500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0064,CRF150L,2,2024-10-15,20000,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0064,CRF150L,3,2025-02-19,22500,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0064,CRF150L,4,2025-06-26,25000,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0064,CRF150L,4,2025-06-26,25000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0065,SCOOPY STYLISH,1,2025-10-06,54500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0065,SCOOPY STYLISH,1,2025-10-06,54500,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0066,REVO 110 SPOKE WHEEL,1,2022-07-25,2500,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0066,REVO 110 SPOKE WHEEL,2,2025-05-20,15000,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0066,REVO 110 SPOKE WHEEL,2,2025-05-20,15000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0066,REVO 110 SPOKE WHEEL,2,2025-05-20,15000,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0067,NEW SUPRA X 125 FI CW,1,2024-06-19,32500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0067,NEW SUPRA X 125 FI CW,2,2024-07-17,33500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0067,NEW SUPRA X 125 FI CW,2,2024-07-17,33500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0067,NEW SUPRA X 125 FI CW,3,2024-11-05,37500,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0067,NEW SUPRA X 125 FI CW,3,2024-11-05,37500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0067,NEW SUPRA X 125 FI CW,4,2025-01-13,40000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0067,NEW SUPRA X 125 FI CW,4,2025-01-13,40000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0067,NEW SUPRA X 125 FI CW,4,2025-01-13,40000,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0067,NEW SUPRA X 125 FI CW,5,2025-03-10,42000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0067,NEW SUPRA X 125 FI CW,5,2025-03-10,42000,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0067,NEW SUPRA X 125 FI CW,6,2025-06-15,45500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0067,NEW SUPRA X 125 FI CW,6,2025-06-15,45500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0067,NEW SUPRA X 125 FI CW,6,2025-06-15,45500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0069,PCX 150,1,2024-01-07,5000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0069,PCX 150,2,2024-06-03,6000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0069,PCX 150,2,2024-06-03,6000,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0069,PCX 150,2,2024-06-03,6000,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0070,NEW SCOOPY FI,1,2024-06-24,22000,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0070,NEW SCOOPY FI,2,2024-12-06,26000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0070,NEW SCOOPY FI,2,2024-12-06,26000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0070,NEW SCOOPY FI,3,2025-01-16,27000,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0070,NEW SCOOPY FI,4,2025-02-26,28000,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0070,NEW SCOOPY FI,4,2025-02-26,28000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0070,NEW SCOOPY FI,4,2025-02-26,28000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0070,NEW SCOOPY FI,5,2025-06-09,30500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0070,NEW SCOOPY FI,5,2025-06-09,30500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0070,NEW SCOOPY FI,5,2025-06-09,30500,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0070,NEW SCOOPY FI,6,2025-09-20,33000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0071,VARIO 150 SPORTY,1,2024-03-31,25500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0071,VARIO 150 SPORTY,1,2024-03-31,25500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0071,VARIO 150 SPORTY,2,2024-07-06,28500,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0071,VARIO 150 SPORTY,2,2024-07-06,28500,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0071,VARIO 150 SPORTY,3,2024-08-23,30000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0071,VARIO 150 SPORTY,3,2024-08-23,30000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0071,VARIO 150 SPORTY,3,2024-08-23,30000,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0071,VARIO 150 SPORTY,4,2025-07-11,40000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0071,VARIO 150 SPORTY,4,2025-07-11,40000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0071,VARIO 150 SPORTY,4,2025-07-11,40000,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0071,VARIO 150 SPORTY,5,2025-09-13,42000,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0071,VARIO 150 SPORTY,5,2025-09-13,42000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0071,VARIO 150 SPORTY,5,2025-09-13,42000,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0072,PCX160 ROADSYNC,1,2024-07-06,29500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0072,PCX160 ROADSYNC,1,2024-07-06,29500,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0072,PCX160 ROADSYNC,2,2024-11-23,34000,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0072,PCX160 ROADSYNC,2,2024-11-23,34000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0073,REVO FIT FI,1,2024-01-24,3500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0073,REVO FIT FI,1,2024-01-24,3500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0073,REVO FIT FI,2,2025-07-16,6000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0073,REVO FIT FI,2,2025-07-16,6000,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0073,REVO FIT FI,2,2025-07-16,6000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0075,BEAT POP CW,1,2024-09-11,32000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0075,BEAT POP CW,1,2024-09-11,32000,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0075,BEAT POP CW,1,2024-09-11,32000,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0075,BEAT POP CW,2,2024-11-27,34500,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0075,BEAT POP CW,2,2024-11-27,34500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0075,BEAT POP CW,2,2024-11-27,34500,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0075,BEAT POP CW,3,2025-07-16,42000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0075,BEAT POP CW,3,2025-07-16,42000,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0075,BEAT POP CW,3,2025-07-16,42000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0077,BEAT POP ESP CW,1,2024-07-03,16000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0077,BEAT POP ESP CW,2,2025-04-15,21000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0077,BEAT POP ESP CW,2,2025-04-15,21000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0078,VARIO 110 CBS ISS,1,2023-07-24,12000,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0078,VARIO 110 CBS ISS,1,2023-07-24,12000,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0078,VARIO 110 CBS ISS,2,2024-08-30,20500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0078,VARIO 110 CBS ISS,2,2024-08-30,20500,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0078,VARIO 110 CBS ISS,2,2024-08-30,20500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0078,VARIO 110 CBS ISS,3,2025-02-12,24000,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0078,VARIO 110 CBS ISS,3,2025-02-12,24000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0078,VARIO 110 CBS ISS,3,2025-02-12,24000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0079,REVO CW FI,1,2024-05-26,28500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0079,REVO CW FI,1,2024-05-26,28500,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0079,REVO CW FI,2,2024-07-27,30500,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0079,REVO CW FI,2,2024-07-27,30500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0079,REVO CW FI,2,2024-07-27,30500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0079,REVO CW FI,3,2024-08-27,31500,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0079,REVO CW FI,3,2024-08-27,31500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0080,STYLO 160 CBS,1,2024-02-03,9000,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0080,STYLO 160 CBS,1,2024-02-03,9000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0080,STYLO 160 CBS,2,2025-08-08,15500,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0080,STYLO 160 CBS,2,2025-08-08,15500,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0082,ADV150 ABS,1,2022-07-20,2000,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0082,ADV150 ABS,1,2022-07-20,2000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0082,ADV150 ABS,2,2023-10-13,6500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0082,ADV150 ABS,2,2023-10-13,6500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0082,ADV150 ABS,2,2023-10-13,6500,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0082,ADV150 ABS,3,2023-12-02,7000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0082,ADV150 ABS,3,2023-12-02,7000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0082,ADV150 ABS,3,2023-12-02,7000,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0082,ADV150 ABS,4,2024-08-08,9500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0082,ADV150 ABS,5,2025-02-24,11500,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0082,ADV150 ABS,5,2025-02-24,11500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0082,ADV150 ABS,6,2025-06-04,12500,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0082,ADV150 ABS,6,2025-06-04,12500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0084,SUPRA X 125 CW,1,2024-07-17,33500,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0085,GENIO CBS ISS SE,1,2024-05-20,23000,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0085,GENIO CBS ISS SE,1,2024-05-20,23000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0085,GENIO CBS ISS SE,1,2024-05-20,23000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0085,GENIO CBS ISS SE,2,2024-11-25,28000,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0085,GENIO CBS ISS SE,2,2024-11-25,28000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0085,GENIO CBS ISS SE,3,2025-02-28,30500,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0085,GENIO CBS ISS SE,3,2025-02-28,30500,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0085,GENIO CBS ISS SE,4,2025-03-18,31000,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0085,GENIO CBS ISS SE,5,2025-04-25,32000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0085,GENIO CBS ISS SE,5,2025-04-25,32000,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0085,GENIO CBS ISS SE,6,2025-06-21,33500,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0086,CB150R,1,2025-04-24,35000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0086,CB150R,1,2025-04-24,35000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0087,VERZA CAST WHEEL,1,2024-09-11,41500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0087,VERZA CAST WHEEL,2,2024-10-05,42500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0087,VERZA CAST WHEEL,2,2024-10-05,42500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0087,VERZA CAST WHEEL,2,2024-10-05,42500,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0087,VERZA CAST WHEEL,3,2025-05-07,51500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0087,VERZA CAST WHEEL,3,2025-05-07,51500,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0087,VERZA CAST WHEEL,3,2025-05-07,51500,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0090,ALL NEW CBR150R,1,2025-04-07,11500,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0091,BLADE,1,2022-09-12,1000,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0091,BLADE,1,2022-09-12,1000,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0091,BLADE,2,2023-01-17,1500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0091,BLADE,2,2023-01-17,1500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0091,BLADE,2,2023-01-17,1500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0091,BLADE,3,2024-06-09,3500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0091,BLADE,3,2024-06-09,3500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0091,BLADE,3,2024-06-09,3500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0092,SUPRA X 125 SW MMC,1,2025-01-27,44500,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0092,SUPRA X 125 SW MMC,1,2025-01-27,44500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0092,SUPRA X 125 SW MMC,1,2025-01-27,44500,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0092,SUPRA X 125 SW MMC,2,2025-09-11,53500,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0092,SUPRA X 125 SW MMC,2,2025-09-11,53500,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0093,BEAT CBS FI MMC,1,2025-07-26,33500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0093,BEAT CBS FI MMC,1,2025-07-26,33500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0093,BEAT CBS FI MMC,1,2025-07-26,33500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0094,PCX160 ABS,1,2024-07-04,17000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0094,PCX160 ABS,1,2024-07-04,17000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0094,PCX160 ABS,2,2024-08-27,18000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0094,PCX160 ABS,3,2024-12-12,20000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0094,PCX160 ABS,3,2024-12-12,20000,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0094,PCX160 ABS,3,2024-12-12,20000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0094,PCX160 ABS,4,2025-08-12,24500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0094,PCX160 ABS,4,2025-08-12,24500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0094,PCX160 ABS,5,2025-10-05,25500,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0094,PCX160 ABS,5,2025-10-05,25500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0095,ALL NEW CBR 150R,1,2023-12-02,16000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0095,ALL NEW CBR 150R,2,2024-03-20,18500,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0095,ALL NEW CBR 150R,3,2024-08-20,22000,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0095,ALL NEW CBR 150R,4,2025-01-20,25500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0095,ALL NEW CBR 150R,5,2025-06-22,29000,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0096,ALL NEW CB150R STREETFIRE,1,2025-03-09,34500,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0096,ALL NEW CB150R STREETFIRE,1,2025-03-09,34500,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0096,ALL NEW CB150R STREETFIRE,1,2025-03-09,34500,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0096,ALL NEW CB150R STREETFIRE,2,2025-06-02,37000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0096,ALL NEW CB150R STREETFIRE,2,2025-06-02,37000,Battery,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0097,ADV 160 ABS,1,2024-06-27,12000,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0097,ADV 160 ABS,1,2024-06-27,12000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0097,ADV 160 ABS,1,2024-06-27,12000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0098,SONIC 150R,1,2024-04-03,25000,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0098,SONIC 150R,2,2024-12-23,33000,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0098,SONIC 150R,2,2024-12-23,33000,Rear Brake Shoes / Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0098,SONIC 150R,3,2025-10-15,42000,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0098,SONIC 150R,3,2025-10-15,42000,Air Filter,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0099,REVO 110 CAST WHEEL,1,2025-06-04,12500,Engine Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0099,REVO 110 CAST WHEEL,1,2025-06-04,12500,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0099,REVO 110 CAST WHEEL,1,2025-06-04,12500,Spark Plug,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0100,NEW VARIO ESP CBS ADVANCE,1,2023-09-09,13000,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0100,NEW VARIO ESP CBS ADVANCE,2,2023-10-27,14000,Gear Oil,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0100,NEW VARIO ESP CBS ADVANCE,3,2024-01-30,16000,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0100,NEW VARIO ESP CBS ADVANCE,3,2024-01-30,16000,Brake Fluid,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0100,NEW VARIO ESP CBS ADVANCE,4,2024-09-23,21000,Tyres,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0100,NEW VARIO ESP CBS ADVANCE,4,2024-09-23,21000,Coolant,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0100,NEW VARIO ESP CBS ADVANCE,5,2024-10-17,21500,Front Brake Pads,Replacement / Service (simulated),Synthetic
+SYN_BIKE_0100,NEW VARIO ESP CBS ADVANCE,5,2024-10-17,21500,Spark Plug,Replacement / Service (simulated),Synthetic

@@ -1,0 +1,6 @@
+Scenario,Condition,Usage,History,Expected,Score,Actual,Pass
+"Good condition, low usage, complete history",10,10,10,Low,15.56,Low,True
+"Moderate condition, medium usage, partial history",50,50,50,Medium,50.0,Medium,True
+Poor condition,90,10,10,High,84.44,High,True
+"Good condition, high usage",10,90,10,Medium,50.0,Medium,True
+"Moderate condition, missing history",50,50,90,High,84.44,High,True

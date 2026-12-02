@@ -1,0 +1,13 @@
+Variable,Fuzzy Set,Function Type,Parameters
+Component Condition,Good,Trapezoidal,"[0, 0, 20, 40]"
+Component Condition,Moderate,Triangular,"[25, 50, 75]"
+Component Condition,Poor,Trapezoidal,"[60, 80, 100, 100]"
+Usage Severity,Low,Trapezoidal,"[0, 0, 20, 40]"
+Usage Severity,Medium,Triangular,"[25, 50, 75]"
+Usage Severity,High,Trapezoidal,"[60, 80, 100, 100]"
+History Uncertainty,Low,Trapezoidal,"[0, 0, 20, 40]"
+History Uncertainty,Medium,Triangular,"[25, 50, 75]"
+History Uncertainty,High,Trapezoidal,"[60, 80, 100, 100]"
+Maintenance Priority,Low,Trapezoidal,"[0, 0, 20, 40]"
+Maintenance Priority,Medium,Triangular,"[25, 50, 75]"
+Maintenance Priority,High,Trapezoidal,"[60, 80, 100, 100]"

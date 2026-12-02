@@ -1,0 +1,1153 @@
+type_motor,Component,Usage_Records,Unique_Work_Orders,Evidence_Status
+ADV 160 ABS,Air Filter,3,1,Observed in Dataset
+ADV 160 ABS,Coolant,11,8,Observed in Dataset
+ADV 160 ABS,Engine Oil,82,70,Observed in Dataset
+ADV 160 ABS,Front Brake Pads,5,2,Observed in Dataset
+ADV 160 ABS,Gear Oil,12,6,Observed in Dataset
+ADV 160 CBS,Engine Oil,66,56,Observed in Dataset
+ADV 160 CBS,Front Brake Pads,9,3,Observed in Dataset
+ADV 160 CBS,Gear Oil,10,5,Observed in Dataset
+ADV150 ABS,Air Filter,6,2,Observed in Dataset
+ADV150 ABS,Coolant,14,7,Observed in Dataset
+ADV150 ABS,Engine Oil,57,25,Observed in Dataset
+ADV150 ABS,Front Brake Pads,12,2,Observed in Dataset
+ADV150 ABS,Gear Oil,13,5,Observed in Dataset
+ADV150 ABS,Spark Plug,8,3,Observed in Dataset
+ADV150 CBS,Air Filter,11,7,Observed in Dataset
+ADV150 CBS,Battery,8,4,Observed in Dataset
+ADV150 CBS,Brake Fluid,5,3,Observed in Dataset
+ADV150 CBS,Coolant,8,6,Observed in Dataset
+ADV150 CBS,Engine Oil,94,56,Observed in Dataset
+ADV150 CBS,Front Brake Pads,12,3,Observed in Dataset
+ADV150 CBS,Gear Oil,19,11,Observed in Dataset
+ADV150 CBS,Rear Brake Shoes / Pads,8,5,Observed in Dataset
+ADV150 CBS,Spark Plug,9,1,Observed in Dataset
+ADV150 CBS,Tyres,2,1,Observed in Dataset
+ADV160 ABS,Air Filter,6,3,Observed in Dataset
+ADV160 ABS,Battery,9,3,Observed in Dataset
+ADV160 ABS,Brake Fluid,7,3,Observed in Dataset
+ADV160 ABS,Coolant,11,4,Observed in Dataset
+ADV160 ABS,Engine Oil,101,69,Observed in Dataset
+ADV160 ABS,Front Brake Pads,11,4,Observed in Dataset
+ADV160 ABS,Gear Oil,22,11,Observed in Dataset
+ADV160 ABS,Rear Brake Shoes / Pads,10,7,Observed in Dataset
+ADV160 ABS,Spark Plug,4,1,Observed in Dataset
+ADV160 CBS,Air Filter,24,8,Observed in Dataset
+ADV160 CBS,Battery,6,4,Observed in Dataset
+ADV160 CBS,Brake Fluid,5,1,Observed in Dataset
+ADV160 CBS,Coolant,17,7,Observed in Dataset
+ADV160 CBS,Engine Oil,158,107,Observed in Dataset
+ADV160 CBS,Front Brake Pads,15,6,Observed in Dataset
+ADV160 CBS,Gear Oil,41,25,Observed in Dataset
+ADV160 CBS,Rear Brake Shoes / Pads,22,11,Observed in Dataset
+ADV160 CBS,Spark Plug,1,1,Observed in Dataset
+ADV160 CBS,Tyres,19,4,Observed in Dataset
+ALL NEW CB150R STREETFIRE,Air Filter,9,4,Observed in Dataset
+ALL NEW CB150R STREETFIRE,Battery,1,1,Observed in Dataset
+ALL NEW CB150R STREETFIRE,Coolant,9,3,Observed in Dataset
+ALL NEW CB150R STREETFIRE,Engine Oil,6,5,Observed in Dataset
+ALL NEW CB150R STREETFIRE,Front Brake Pads,3,2,Observed in Dataset
+ALL NEW CB150R STREETFIRE,Spark Plug,1,1,Observed in Dataset
+ALL NEW CBR 150R,Coolant,7,4,Observed in Dataset
+ALL NEW CBR 150R,Engine Oil,3,3,Observed in Dataset
+ALL NEW CBR 150R,Front Brake Pads,5,3,Observed in Dataset
+ALL NEW CBR 150R,Tyres,6,6,Observed in Dataset
+ALL NEW CBR150R,Air Filter,12,4,Observed in Dataset
+ALL NEW CBR150R,Battery,2,2,Observed in Dataset
+ALL NEW CBR150R,Coolant,7,4,Observed in Dataset
+ALL NEW CBR150R,Engine Oil,6,4,Observed in Dataset
+ALL NEW CBR150R,Front Brake Pads,4,2,Observed in Dataset
+ALL NEW CBR150R,Gear Oil,1,1,Observed in Dataset
+ALL NEW CBR150R,Rear Brake Shoes / Pads,2,1,Observed in Dataset
+ALL NEW CBR150R,Spark Plug,6,5,Observed in Dataset
+ALL NEW CBR150R,Tyres,1,1,Observed in Dataset
+ALL NEW SCOOPY PLAYFUL,Engine Oil,14,9,Observed in Dataset
+ALL NEW SCOOPY PLAYFUL,Front Brake Pads,4,2,Observed in Dataset
+ALL NEW SCOOPY PLAYFUL,Gear Oil,4,3,Observed in Dataset
+ALL NEW SCOOPY PLAYFUL,Rear Brake Shoes / Pads,2,1,Observed in Dataset
+ALL NEW SCOOPY PLAYFUL,Spark Plug,9,4,Observed in Dataset
+ALL NEW SCOOPY SPORTY,Air Filter,10,6,Observed in Dataset
+ALL NEW SCOOPY SPORTY,Battery,7,6,Observed in Dataset
+ALL NEW SCOOPY SPORTY,Brake Fluid,1,1,Observed in Dataset
+ALL NEW SCOOPY SPORTY,Engine Oil,204,117,Observed in Dataset
+ALL NEW SCOOPY SPORTY,Front Brake Pads,26,7,Observed in Dataset
+ALL NEW SCOOPY SPORTY,Gear Oil,62,27,Observed in Dataset
+ALL NEW SCOOPY SPORTY,Rear Brake Shoes / Pads,35,12,Observed in Dataset
+ALL NEW SCOOPY SPORTY,Spark Plug,32,20,Observed in Dataset
+ALL NEW SCOOPY SPORTY,Tyres,24,7,Observed in Dataset
+ALL NEW SCOOPY STYLISH,Air Filter,37,15,Observed in Dataset
+ALL NEW SCOOPY STYLISH,Battery,21,7,Observed in Dataset
+ALL NEW SCOOPY STYLISH,Brake Fluid,40,6,Observed in Dataset
+ALL NEW SCOOPY STYLISH,Coolant,1,1,Observed in Dataset
+ALL NEW SCOOPY STYLISH,Engine Oil,309,169,Observed in Dataset
+ALL NEW SCOOPY STYLISH,Front Brake Pads,45,11,Observed in Dataset
+ALL NEW SCOOPY STYLISH,Gear Oil,70,25,Observed in Dataset
+ALL NEW SCOOPY STYLISH,Rear Brake Shoes / Pads,62,18,Observed in Dataset
+ALL NEW SCOOPY STYLISH,Spark Plug,66,25,Observed in Dataset
+ALL NEW SCOOPY STYLISH,Tyres,39,15,Observed in Dataset
+ALL NEW SCOOPY STYLISH PLUS,Air Filter,2,1,Observed in Dataset
+ALL NEW SCOOPY STYLISH PLUS,Engine Oil,6,4,Observed in Dataset
+ALL NEW SCOOPY STYLISH PLUS,Front Brake Pads,3,1,Observed in Dataset
+ALL NEW SCOOPY STYLISH PLUS,Rear Brake Shoes / Pads,2,1,Observed in Dataset
+ALL NEW SCOOPY STYLISH PLUS,Tyres,2,1,Observed in Dataset
+ALL NEW SONIC 150 R,Air Filter,3,1,Observed in Dataset
+ALL NEW SONIC 150 R,Engine Oil,6,4,Observed in Dataset
+ALL NEW SONIC 150 R,Tyres,1,1,Observed in Dataset
+BEAT,Air Filter,1,1,Observed in Dataset
+BEAT,Battery,17,10,Observed in Dataset
+BEAT,Brake Fluid,4,2,Observed in Dataset
+BEAT,Engine Oil,96,57,Observed in Dataset
+BEAT,Front Brake Pads,19,4,Observed in Dataset
+BEAT,Gear Oil,46,19,Observed in Dataset
+BEAT,Rear Brake Shoes / Pads,6,3,Observed in Dataset
+BEAT,Spark Plug,25,6,Observed in Dataset
+BEAT CBS FI MMC,Battery,3,1,Observed in Dataset
+BEAT CBS FI MMC,Brake Fluid,3,1,Observed in Dataset
+BEAT CBS FI MMC,Engine Oil,29,18,Observed in Dataset
+BEAT CBS FI MMC,Front Brake Pads,7,3,Observed in Dataset
+BEAT CBS FI MMC,Gear Oil,11,5,Observed in Dataset
+BEAT CBS FI MMC,Rear Brake Shoes / Pads,9,5,Observed in Dataset
+BEAT CBS FI MMC,Spark Plug,1,1,Observed in Dataset
+BEAT CW FI MMC,Air Filter,30,9,Observed in Dataset
+BEAT CW FI MMC,Battery,7,7,Observed in Dataset
+BEAT CW FI MMC,Brake Fluid,18,2,Observed in Dataset
+BEAT CW FI MMC,Coolant,1,1,Observed in Dataset
+BEAT CW FI MMC,Engine Oil,220,111,Observed in Dataset
+BEAT CW FI MMC,Front Brake Pads,28,8,Observed in Dataset
+BEAT CW FI MMC,Gear Oil,87,30,Observed in Dataset
+BEAT CW FI MMC,Rear Brake Shoes / Pads,44,14,Observed in Dataset
+BEAT CW FI MMC,Spark Plug,38,20,Observed in Dataset
+BEAT CW FI MMC,Tyres,6,4,Observed in Dataset
+BEAT FI CBS,Air Filter,13,4,Observed in Dataset
+BEAT FI CBS,Battery,10,7,Observed in Dataset
+BEAT FI CBS,Brake Fluid,12,5,Observed in Dataset
+BEAT FI CBS,Engine Oil,132,72,Observed in Dataset
+BEAT FI CBS,Front Brake Pads,9,5,Observed in Dataset
+BEAT FI CBS,Gear Oil,50,26,Observed in Dataset
+BEAT FI CBS,Rear Brake Shoes / Pads,23,7,Observed in Dataset
+BEAT FI CBS,Spark Plug,28,11,Observed in Dataset
+BEAT FI CBS,Tyres,8,5,Observed in Dataset
+BEAT FI CW,Air Filter,62,16,Observed in Dataset
+BEAT FI CW,Battery,14,9,Observed in Dataset
+BEAT FI CW,Brake Fluid,19,5,Observed in Dataset
+BEAT FI CW,Coolant,11,5,Observed in Dataset
+BEAT FI CW,Engine Oil,427,220,Observed in Dataset
+BEAT FI CW,Front Brake Pads,70,17,Observed in Dataset
+BEAT FI CW,Gear Oil,143,55,Observed in Dataset
+BEAT FI CW,Rear Brake Shoes / Pads,64,24,Observed in Dataset
+BEAT FI CW,Spark Plug,70,35,Observed in Dataset
+BEAT FI CW,Tyres,14,3,Observed in Dataset
+BEAT FI SW,Air Filter,35,9,Observed in Dataset
+BEAT FI SW,Battery,12,4,Observed in Dataset
+BEAT FI SW,Brake Fluid,11,4,Observed in Dataset
+BEAT FI SW,Coolant,2,2,Observed in Dataset
+BEAT FI SW,Engine Oil,176,103,Observed in Dataset
+BEAT FI SW,Front Brake Pads,36,11,Observed in Dataset
+BEAT FI SW,Gear Oil,55,21,Observed in Dataset
+BEAT FI SW,Rear Brake Shoes / Pads,43,13,Observed in Dataset
+BEAT FI SW,Spark Plug,48,18,Observed in Dataset
+BEAT FI SW,Tyres,8,3,Observed in Dataset
+BEAT POP CBS,Air Filter,1,1,Observed in Dataset
+BEAT POP CBS,Engine Oil,8,4,Observed in Dataset
+BEAT POP CBS,Front Brake Pads,1,1,Observed in Dataset
+BEAT POP CBS,Gear Oil,3,1,Observed in Dataset
+BEAT POP CBS,Rear Brake Shoes / Pads,7,2,Observed in Dataset
+BEAT POP CBS,Spark Plug,2,1,Observed in Dataset
+BEAT POP CBS ISS,Engine Oil,15,9,Observed in Dataset
+BEAT POP CBS ISS,Gear Oil,7,4,Observed in Dataset
+BEAT POP CBS ISS,Rear Brake Shoes / Pads,6,2,Observed in Dataset
+BEAT POP CBS ISS,Spark Plug,4,2,Observed in Dataset
+BEAT POP CW,Air Filter,7,2,Observed in Dataset
+BEAT POP CW,Battery,3,3,Observed in Dataset
+BEAT POP CW,Coolant,2,2,Observed in Dataset
+BEAT POP CW,Engine Oil,38,21,Observed in Dataset
+BEAT POP CW,Front Brake Pads,2,1,Observed in Dataset
+BEAT POP CW,Gear Oil,13,5,Observed in Dataset
+BEAT POP CW,Rear Brake Shoes / Pads,3,1,Observed in Dataset
+BEAT POP CW,Spark Plug,11,4,Observed in Dataset
+BEAT POP CW,Tyres,1,1,Observed in Dataset
+BEAT POP ESP CBS,Engine Oil,4,2,Observed in Dataset
+BEAT POP ESP CBS,Gear Oil,3,1,Observed in Dataset
+BEAT POP ESP CBS,Rear Brake Shoes / Pads,3,1,Observed in Dataset
+BEAT POP ESP CBS,Spark Plug,1,1,Observed in Dataset
+BEAT POP ESP CBS COMIC,Engine Oil,1,1,Observed in Dataset
+BEAT POP ESP CBS ISS,Engine Oil,3,1,Observed in Dataset
+BEAT POP ESP CBS ISS,Rear Brake Shoes / Pads,3,1,Observed in Dataset
+BEAT POP ESP CBS ISS,Spark Plug,1,1,Observed in Dataset
+BEAT POP ESP CBS PIXEL,Brake Fluid,7,1,Observed in Dataset
+BEAT POP ESP CBS PIXEL,Engine Oil,9,3,Observed in Dataset
+BEAT POP ESP CBS PIXEL,Front Brake Pads,7,1,Observed in Dataset
+BEAT POP ESP CBS PIXEL,Gear Oil,7,1,Observed in Dataset
+BEAT POP ESP CBS PIXEL,Rear Brake Shoes / Pads,7,1,Observed in Dataset
+BEAT POP ESP CBS PIXEL,Spark Plug,2,1,Observed in Dataset
+BEAT POP ESP CBS-ISS,Engine Oil,4,4,Observed in Dataset
+BEAT POP ESP CBS-ISS,Spark Plug,1,1,Observed in Dataset
+BEAT POP ESP CW,Air Filter,7,2,Observed in Dataset
+BEAT POP ESP CW,Battery,1,1,Observed in Dataset
+BEAT POP ESP CW,Engine Oil,30,8,Observed in Dataset
+BEAT POP ESP CW,Front Brake Pads,7,2,Observed in Dataset
+BEAT POP ESP CW,Gear Oil,21,4,Observed in Dataset
+BEAT POP ESP CW,Rear Brake Shoes / Pads,14,2,Observed in Dataset
+BEAT POP ESP CW,Spark Plug,19,3,Observed in Dataset
+BEAT POP ESP CW,Tyres,18,1,Observed in Dataset
+BEAT POP ESP CW COMIC,Air Filter,3,1,Observed in Dataset
+BEAT POP ESP CW COMIC,Brake Fluid,1,1,Observed in Dataset
+BEAT POP ESP CW COMIC,Engine Oil,7,4,Observed in Dataset
+BEAT POP ESP CW COMIC,Front Brake Pads,1,1,Observed in Dataset
+BEAT POP ESP CW COMIC,Gear Oil,1,1,Observed in Dataset
+BEAT POP ESP CW COMIC,Rear Brake Shoes / Pads,4,2,Observed in Dataset
+BEAT POP ESP CW COMIC,Spark Plug,7,4,Observed in Dataset
+BEAT POP ESP CW PIXEL,Battery,1,1,Observed in Dataset
+BEAT POP ESP CW PIXEL,Engine Oil,8,7,Observed in Dataset
+BEAT POP ESP CW PIXEL,Tyres,2,1,Observed in Dataset
+BEAT SPORTY,Air Filter,15,6,Observed in Dataset
+BEAT SPORTY,Battery,10,6,Observed in Dataset
+BEAT SPORTY,Brake Fluid,5,5,Observed in Dataset
+BEAT SPORTY,Engine Oil,211,133,Observed in Dataset
+BEAT SPORTY,Front Brake Pads,28,6,Observed in Dataset
+BEAT SPORTY,Gear Oil,82,36,Observed in Dataset
+BEAT SPORTY,Rear Brake Shoes / Pads,30,6,Observed in Dataset
+BEAT SPORTY,Spark Plug,25,15,Observed in Dataset
+BEAT SPORTY,Tyres,5,3,Observed in Dataset
+BEAT SPORTY CBS,Air Filter,175,61,Observed in Dataset
+BEAT SPORTY CBS,Battery,59,29,Observed in Dataset
+BEAT SPORTY CBS,Brake Fluid,101,21,Observed in Dataset
+BEAT SPORTY CBS,Coolant,3,3,Observed in Dataset
+BEAT SPORTY CBS,Engine Oil,2325,1672,Observed in Dataset
+BEAT SPORTY CBS,Front Brake Pads,152,62,Observed in Dataset
+BEAT SPORTY CBS,Gear Oil,691,313,Observed in Dataset
+BEAT SPORTY CBS,Rear Brake Shoes / Pads,288,107,Observed in Dataset
+BEAT SPORTY CBS,Spark Plug,366,134,Observed in Dataset
+BEAT SPORTY CBS,Tyres,72,26,Observed in Dataset
+BEAT SPORTY CBS ACCS,Engine Oil,3,1,Observed in Dataset
+BEAT SPORTY CBS ACCS,Front Brake Pads,3,1,Observed in Dataset
+BEAT SPORTY CBS ACCS,Gear Oil,3,1,Observed in Dataset
+BEAT SPORTY CBS ACCS,Spark Plug,3,1,Observed in Dataset
+BEAT SPORTY CBS ISS,Air Filter,173,39,Observed in Dataset
+BEAT SPORTY CBS ISS,Battery,48,21,Observed in Dataset
+BEAT SPORTY CBS ISS,Brake Fluid,112,23,Observed in Dataset
+BEAT SPORTY CBS ISS,Coolant,3,2,Observed in Dataset
+BEAT SPORTY CBS ISS,Engine Oil,765,378,Observed in Dataset
+BEAT SPORTY CBS ISS,Front Brake Pads,87,32,Observed in Dataset
+BEAT SPORTY CBS ISS,Gear Oil,336,112,Observed in Dataset
+BEAT SPORTY CBS ISS,Rear Brake Shoes / Pads,158,45,Observed in Dataset
+BEAT SPORTY CBS ISS,Spark Plug,177,59,Observed in Dataset
+BEAT SPORTY CBS ISS,Tyres,44,15,Observed in Dataset
+BEAT SPORTY CBS ISS DELUXE,Air Filter,185,52,Observed in Dataset
+BEAT SPORTY CBS ISS DELUXE,Battery,35,7,Observed in Dataset
+BEAT SPORTY CBS ISS DELUXE,Brake Fluid,84,21,Observed in Dataset
+BEAT SPORTY CBS ISS DELUXE,Coolant,1,1,Observed in Dataset
+BEAT SPORTY CBS ISS DELUXE,Engine Oil,1428,923,Observed in Dataset
+BEAT SPORTY CBS ISS DELUXE,Front Brake Pads,113,54,Observed in Dataset
+BEAT SPORTY CBS ISS DELUXE,Gear Oil,558,224,Observed in Dataset
+BEAT SPORTY CBS ISS DELUXE,Rear Brake Shoes / Pads,186,72,Observed in Dataset
+BEAT SPORTY CBS ISS DELUXE,Spark Plug,260,67,Observed in Dataset
+BEAT SPORTY CBS ISS DELUXE,Tyres,61,14,Observed in Dataset
+BEAT SPORTY CW,Air Filter,197,60,Observed in Dataset
+BEAT SPORTY CW,Battery,59,36,Observed in Dataset
+BEAT SPORTY CW,Brake Fluid,74,17,Observed in Dataset
+BEAT SPORTY CW,Coolant,9,7,Observed in Dataset
+BEAT SPORTY CW,Engine Oil,1301,684,Observed in Dataset
+BEAT SPORTY CW,Front Brake Pads,119,48,Observed in Dataset
+BEAT SPORTY CW,Gear Oil,421,150,Observed in Dataset
+BEAT SPORTY CW,Rear Brake Shoes / Pads,153,75,Observed in Dataset
+BEAT SPORTY CW,Spark Plug,231,100,Observed in Dataset
+BEAT SPORTY CW,Tyres,67,27,Observed in Dataset
+BEAT SPORTY DLX SMART KEY,Air Filter,15,3,Observed in Dataset
+BEAT SPORTY DLX SMART KEY,Battery,2,2,Observed in Dataset
+BEAT SPORTY DLX SMART KEY,Brake Fluid,2,1,Observed in Dataset
+BEAT SPORTY DLX SMART KEY,Engine Oil,729,676,Observed in Dataset
+BEAT SPORTY DLX SMART KEY,Front Brake Pads,2,1,Observed in Dataset
+BEAT SPORTY DLX SMART KEY,Gear Oil,67,45,Observed in Dataset
+BEAT SPORTY DLX SMART KEY,Rear Brake Shoes / Pads,4,3,Observed in Dataset
+BEAT SPORTY DLX SMART KEY,Spark Plug,20,6,Observed in Dataset
+BEAT STREET,Air Filter,99,32,Observed in Dataset
+BEAT STREET,Battery,16,5,Observed in Dataset
+BEAT STREET,Brake Fluid,16,8,Observed in Dataset
+BEAT STREET,Engine Oil,973,765,Observed in Dataset
+BEAT STREET,Front Brake Pads,63,32,Observed in Dataset
+BEAT STREET,Gear Oil,256,138,Observed in Dataset
+BEAT STREET,Rear Brake Shoes / Pads,87,34,Observed in Dataset
+BEAT STREET,Spark Plug,116,40,Observed in Dataset
+BEAT STREET,Tyres,12,6,Observed in Dataset
+BEAT STREET CBS,Air Filter,55,16,Observed in Dataset
+BEAT STREET CBS,Battery,22,12,Observed in Dataset
+BEAT STREET CBS,Brake Fluid,26,7,Observed in Dataset
+BEAT STREET CBS,Coolant,7,3,Observed in Dataset
+BEAT STREET CBS,Engine Oil,329,167,Observed in Dataset
+BEAT STREET CBS,Front Brake Pads,43,17,Observed in Dataset
+BEAT STREET CBS,Gear Oil,128,44,Observed in Dataset
+BEAT STREET CBS,Rear Brake Shoes / Pads,40,16,Observed in Dataset
+BEAT STREET CBS,Spark Plug,67,28,Observed in Dataset
+BEAT STREET CBS,Tyres,13,7,Observed in Dataset
+BEAT SW FI MMC,Air Filter,3,2,Observed in Dataset
+BEAT SW FI MMC,Battery,2,2,Observed in Dataset
+BEAT SW FI MMC,Coolant,1,1,Observed in Dataset
+BEAT SW FI MMC,Engine Oil,32,19,Observed in Dataset
+BEAT SW FI MMC,Front Brake Pads,4,1,Observed in Dataset
+BEAT SW FI MMC,Gear Oil,18,11,Observed in Dataset
+BEAT SW FI MMC,Rear Brake Shoes / Pads,1,1,Observed in Dataset
+BLADE,Air Filter,2,1,Observed in Dataset
+BLADE,Battery,3,2,Observed in Dataset
+BLADE,Brake Fluid,3,3,Observed in Dataset
+BLADE,Engine Oil,33,25,Observed in Dataset
+BLADE,Front Brake Pads,6,2,Observed in Dataset
+BLADE,Gear Oil,1,1,Observed in Dataset
+BLADE,Rear Brake Shoes / Pads,1,1,Observed in Dataset
+BLADE,Spark Plug,7,4,Observed in Dataset
+BLADE R,Engine Oil,13,6,Observed in Dataset
+BLADE R,Spark Plug,4,1,Observed in Dataset
+BLADE S,Engine Oil,4,3,Observed in Dataset
+BLADE S,Front Brake Pads,1,1,Observed in Dataset
+CB150 VERZA CW,Air Filter,21,5,Observed in Dataset
+CB150 VERZA CW,Brake Fluid,7,1,Observed in Dataset
+CB150 VERZA CW,Engine Oil,43,36,Observed in Dataset
+CB150 VERZA CW,Front Brake Pads,21,8,Observed in Dataset
+CB150 VERZA CW,Rear Brake Shoes / Pads,4,2,Observed in Dataset
+CB150 VERZA CW,Spark Plug,33,10,Observed in Dataset
+CB150 VERZA CW,Tyres,2,2,Observed in Dataset
+CB150 VERZA SW,Engine Oil,11,5,Observed in Dataset
+CB150 VERZA SW,Gear Oil,2,1,Observed in Dataset
+CB150 VERZA SW,Tyres,3,1,Observed in Dataset
+CB150R,Air Filter,3,1,Observed in Dataset
+CB150R,Battery,13,1,Observed in Dataset
+CB150R,Coolant,21,5,Observed in Dataset
+CB150R,Engine Oil,14,9,Observed in Dataset
+CB150R,Front Brake Pads,1,1,Observed in Dataset
+CB150R,Spark Plug,6,2,Observed in Dataset
+CB150R STREETFIRE,Air Filter,21,6,Observed in Dataset
+CB150R STREETFIRE,Battery,3,2,Observed in Dataset
+CB150R STREETFIRE,Brake Fluid,4,2,Observed in Dataset
+CB150R STREETFIRE,Coolant,24,9,Observed in Dataset
+CB150R STREETFIRE,Engine Oil,52,30,Observed in Dataset
+CB150R STREETFIRE,Front Brake Pads,10,5,Observed in Dataset
+CB150R STREETFIRE,Rear Brake Shoes / Pads,15,8,Observed in Dataset
+CB150R STREETFIRE,Spark Plug,26,7,Observed in Dataset
+CB150R STREETFIRE,Tyres,13,3,Observed in Dataset
+CB150R STREETFIRE SPECIAL,Air Filter,1,1,Observed in Dataset
+CB150R STREETFIRE SPECIAL,Coolant,3,2,Observed in Dataset
+CB150R STREETFIRE SPECIAL,Engine Oil,2,2,Observed in Dataset
+CB150R STREETFIRE SPECIAL,Front Brake Pads,1,1,Observed in Dataset
+CB150R STREETFIRE SPECIAL,Rear Brake Shoes / Pads,3,1,Observed in Dataset
+CB150X SE,Coolant,2,1,Observed in Dataset
+CB150X SE,Front Brake Pads,2,1,Observed in Dataset
+CB150X SE,Rear Brake Shoes / Pads,2,1,Observed in Dataset
+CB150X STD,Air Filter,1,1,Observed in Dataset
+CB150X STD,Coolant,1,1,Observed in Dataset
+CB150X STD,Engine Oil,1,1,Observed in Dataset
+CB150X STD,Front Brake Pads,3,1,Observed in Dataset
+CB150X STD,Rear Brake Shoes / Pads,3,1,Observed in Dataset
+CBR 150R,Coolant,4,2,Observed in Dataset
+CBR 150R,Engine Oil,2,2,Observed in Dataset
+CBR 150R,Spark Plug,2,2,Observed in Dataset
+CBR 150R ABS,Air Filter,1,1,Observed in Dataset
+CBR 150R ABS,Engine Oil,2,2,Observed in Dataset
+CBR 150R ABS,Rear Brake Shoes / Pads,3,1,Observed in Dataset
+CBR 150R ABS,Spark Plug,1,1,Observed in Dataset
+CBR 150R STD,Air Filter,18,7,Observed in Dataset
+CBR 150R STD,Battery,1,1,Observed in Dataset
+CBR 150R STD,Brake Fluid,1,1,Observed in Dataset
+CBR 150R STD,Coolant,13,5,Observed in Dataset
+CBR 150R STD,Engine Oil,14,9,Observed in Dataset
+CBR 150R STD,Front Brake Pads,9,3,Observed in Dataset
+CBR 150R STD,Gear Oil,5,2,Observed in Dataset
+CBR 150R STD,Rear Brake Shoes / Pads,2,1,Observed in Dataset
+CBR 150R STD,Spark Plug,6,4,Observed in Dataset
+CRF150L,Brake Fluid,6,1,Observed in Dataset
+CRF150L,Engine Oil,85,54,Observed in Dataset
+CRF150L,Front Brake Pads,10,4,Observed in Dataset
+CRF150L,Gear Oil,1,1,Observed in Dataset
+CRF150L,Rear Brake Shoes / Pads,2,1,Observed in Dataset
+CRF150L,Spark Plug,27,8,Observed in Dataset
+CS1,Battery,1,1,Observed in Dataset
+CS1,Coolant,2,1,Observed in Dataset
+CS1,Engine Oil,4,3,Observed in Dataset
+FORZA,Air Filter,1,1,Observed in Dataset
+FORZA,Engine Oil,4,3,Observed in Dataset
+FORZA,Gear Oil,1,1,Observed in Dataset
+GENIO CBS,Air Filter,54,11,Observed in Dataset
+GENIO CBS,Battery,14,1,Observed in Dataset
+GENIO CBS,Brake Fluid,14,1,Observed in Dataset
+GENIO CBS,Engine Oil,260,146,Observed in Dataset
+GENIO CBS,Front Brake Pads,34,10,Observed in Dataset
+GENIO CBS,Gear Oil,111,48,Observed in Dataset
+GENIO CBS,Rear Brake Shoes / Pads,50,12,Observed in Dataset
+GENIO CBS,Spark Plug,75,23,Observed in Dataset
+GENIO CBS,Tyres,17,3,Observed in Dataset
+GENIO CBS ISS,Air Filter,38,11,Observed in Dataset
+GENIO CBS ISS,Battery,2,1,Observed in Dataset
+GENIO CBS ISS,Brake Fluid,4,1,Observed in Dataset
+GENIO CBS ISS,Engine Oil,254,158,Observed in Dataset
+GENIO CBS ISS,Front Brake Pads,28,14,Observed in Dataset
+GENIO CBS ISS,Gear Oil,101,40,Observed in Dataset
+GENIO CBS ISS,Rear Brake Shoes / Pads,15,5,Observed in Dataset
+GENIO CBS ISS,Spark Plug,39,15,Observed in Dataset
+GENIO CBS ISS,Tyres,21,6,Observed in Dataset
+GENIO CBS ISS SE,Air Filter,1,1,Observed in Dataset
+GENIO CBS ISS SE,Engine Oil,42,22,Observed in Dataset
+GENIO CBS ISS SE,Front Brake Pads,8,4,Observed in Dataset
+GENIO CBS ISS SE,Gear Oil,14,7,Observed in Dataset
+GENIO CBS ISS SE,Rear Brake Shoes / Pads,9,4,Observed in Dataset
+KARISMA 125,Battery,4,1,Observed in Dataset
+KARISMA 125,Brake Fluid,4,1,Observed in Dataset
+KARISMA 125,Engine Oil,13,7,Observed in Dataset
+KARISMA 125,Spark Plug,1,1,Observed in Dataset
+KARISMA 125 D,Brake Fluid,1,1,Observed in Dataset
+KARISMA 125 D,Engine Oil,2,2,Observed in Dataset
+KARISMA 125 D,Gear Oil,1,1,Observed in Dataset
+KARISMA D1,Engine Oil,1,1,Observed in Dataset
+KARISMA D1,Spark Plug,1,1,Observed in Dataset
+KIRANA,Front Brake Pads,2,1,Observed in Dataset
+LEGENDA,Battery,1,1,Observed in Dataset
+LEGENDA,Engine Oil,7,5,Observed in Dataset
+LEGENDA,Spark Plug,1,1,Observed in Dataset
+MEGA PRO,Engine Oil,3,3,Observed in Dataset
+MEGA PRO,Rear Brake Shoes / Pads,4,1,Observed in Dataset
+MEGA PRO,Spark Plug,1,1,Observed in Dataset
+MEGA PRO CW,Brake Fluid,3,1,Observed in Dataset
+MEGA PRO CW,Engine Oil,5,3,Observed in Dataset
+MEGA PRO STD,Engine Oil,4,1,Observed in Dataset
+MEGA PRO STD,Spark Plug,4,1,Observed in Dataset
+MEGAPRO CW FI,Engine Oil,2,1,Observed in Dataset
+MEGAPRO CW FI,Front Brake Pads,3,1,Observed in Dataset
+MEGAPRO CW FI,Spark Plug,1,1,Observed in Dataset
+NEW BEAT CAST WHEEL,Air Filter,3,1,Observed in Dataset
+NEW BEAT CAST WHEEL,Battery,8,5,Observed in Dataset
+NEW BEAT CAST WHEEL,Brake Fluid,6,2,Observed in Dataset
+NEW BEAT CAST WHEEL,Engine Oil,165,94,Observed in Dataset
+NEW BEAT CAST WHEEL,Front Brake Pads,24,5,Observed in Dataset
+NEW BEAT CAST WHEEL,Gear Oil,51,20,Observed in Dataset
+NEW BEAT CAST WHEEL,Rear Brake Shoes / Pads,11,6,Observed in Dataset
+NEW BEAT CAST WHEEL,Spark Plug,55,23,Observed in Dataset
+NEW BEAT CAST WHEEL,Tyres,6,4,Observed in Dataset
+NEW BEAT SPOKE WHEEL,Engine Oil,16,7,Observed in Dataset
+NEW BEAT SPOKE WHEEL,Front Brake Pads,2,1,Observed in Dataset
+NEW BEAT SPOKE WHEEL,Gear Oil,9,3,Observed in Dataset
+NEW BEAT SPOKE WHEEL,Spark Plug,2,1,Observed in Dataset
+NEW BLADE 125 FI R,Engine Oil,5,3,Observed in Dataset
+NEW BLADE 125 FI R,Rear Brake Shoes / Pads,1,1,Observed in Dataset
+NEW BLADE 125 FI R STD,Engine Oil,8,3,Observed in Dataset
+NEW BLADE 125 FI R STD,Front Brake Pads,5,1,Observed in Dataset
+NEW BLADE 125 FI R STD,Spark Plug,1,1,Observed in Dataset
+NEW BLADE R 125 FI,Air Filter,2,1,Observed in Dataset
+NEW BLADE R 125 FI,Engine Oil,17,10,Observed in Dataset
+NEW BLADE R 125 FI,Front Brake Pads,1,1,Observed in Dataset
+NEW BLADE R 125 FI,Spark Plug,18,3,Observed in Dataset
+NEW BLADE R 125 FI,Tyres,1,1,Observed in Dataset
+NEW BLADE S 125 FI,Engine Oil,4,3,Observed in Dataset
+NEW CB150R STREETFIRE,Air Filter,2,1,Observed in Dataset
+NEW CB150R STREETFIRE,Battery,5,4,Observed in Dataset
+NEW CB150R STREETFIRE,Brake Fluid,1,1,Observed in Dataset
+NEW CB150R STREETFIRE,Coolant,9,4,Observed in Dataset
+NEW CB150R STREETFIRE,Engine Oil,11,7,Observed in Dataset
+NEW CB150R STREETFIRE,Front Brake Pads,6,5,Observed in Dataset
+NEW CB150R STREETFIRE,Gear Oil,1,1,Observed in Dataset
+NEW CB150R STREETFIRE,Rear Brake Shoes / Pads,4,2,Observed in Dataset
+NEW CB150R STREETFIRE,Spark Plug,4,3,Observed in Dataset
+NEW CB150R STREETFIRE,Tyres,2,1,Observed in Dataset
+NEW CBR 150R,Air Filter,1,1,Observed in Dataset
+NEW CBR 150R,Coolant,5,2,Observed in Dataset
+NEW CBR 150R,Engine Oil,5,4,Observed in Dataset
+NEW CBR 150R,Rear Brake Shoes / Pads,1,1,Observed in Dataset
+NEW CBR 150R,Spark Plug,1,1,Observed in Dataset
+NEW CBR 150R,Tyres,1,1,Observed in Dataset
+NEW CBR 150R ABS,Air Filter,1,1,Observed in Dataset
+NEW CBR 150R ABS,Engine Oil,1,1,Observed in Dataset
+NEW CBR 250RR ABS,Engine Oil,1,1,Observed in Dataset
+NEW CBR250RR ABS,Air Filter,3,1,Observed in Dataset
+NEW CBR250RR STD,Engine Oil,1,1,Observed in Dataset
+NEW MEGA PRO CW,Battery,2,1,Observed in Dataset
+NEW MEGA PRO CW,Engine Oil,2,2,Observed in Dataset
+NEW MEGA PRO CW,Tyres,2,2,Observed in Dataset
+NEW MEGA PRO STD,Spark Plug,1,1,Observed in Dataset
+NEW PCX 150,Battery,2,1,Observed in Dataset
+NEW PCX 150,Coolant,2,1,Observed in Dataset
+NEW PCX 150,Engine Oil,10,6,Observed in Dataset
+NEW PCX 150,Front Brake Pads,2,1,Observed in Dataset
+NEW PCX 150,Gear Oil,5,2,Observed in Dataset
+NEW PCX 150,Rear Brake Shoes / Pads,5,2,Observed in Dataset
+NEW PCX 150,Spark Plug,3,1,Observed in Dataset
+NEW PCX 150 ABS,Air Filter,33,12,Observed in Dataset
+NEW PCX 150 ABS,Battery,6,4,Observed in Dataset
+NEW PCX 150 ABS,Brake Fluid,13,4,Observed in Dataset
+NEW PCX 150 ABS,Coolant,39,17,Observed in Dataset
+NEW PCX 150 ABS,Engine Oil,327,132,Observed in Dataset
+NEW PCX 150 ABS,Front Brake Pads,34,17,Observed in Dataset
+NEW PCX 150 ABS,Gear Oil,118,31,Observed in Dataset
+NEW PCX 150 ABS,Rear Brake Shoes / Pads,96,16,Observed in Dataset
+NEW PCX 150 ABS,Spark Plug,59,13,Observed in Dataset
+NEW PCX 150 ABS,Tyres,21,7,Observed in Dataset
+NEW PCX 150 CBS,Air Filter,34,16,Observed in Dataset
+NEW PCX 150 CBS,Battery,11,6,Observed in Dataset
+NEW PCX 150 CBS,Brake Fluid,5,3,Observed in Dataset
+NEW PCX 150 CBS,Coolant,63,27,Observed in Dataset
+NEW PCX 150 CBS,Engine Oil,482,219,Observed in Dataset
+NEW PCX 150 CBS,Front Brake Pads,41,17,Observed in Dataset
+NEW PCX 150 CBS,Gear Oil,186,50,Observed in Dataset
+NEW PCX 150 CBS,Rear Brake Shoes / Pads,164,33,Observed in Dataset
+NEW PCX 150 CBS,Spark Plug,107,23,Observed in Dataset
+NEW PCX 150 CBS,Tyres,3,2,Observed in Dataset
+NEW SCOOPY FASHION,Air Filter,54,12,Observed in Dataset
+NEW SCOOPY FASHION,Brake Fluid,15,4,Observed in Dataset
+NEW SCOOPY FASHION,Engine Oil,235,142,Observed in Dataset
+NEW SCOOPY FASHION,Front Brake Pads,37,13,Observed in Dataset
+NEW SCOOPY FASHION,Gear Oil,91,42,Observed in Dataset
+NEW SCOOPY FASHION,Rear Brake Shoes / Pads,39,14,Observed in Dataset
+NEW SCOOPY FASHION,Spark Plug,53,15,Observed in Dataset
+NEW SCOOPY FASHION JKT,Engine Oil,6,4,Observed in Dataset
+NEW SCOOPY FASHION JKT,Gear Oil,2,1,Observed in Dataset
+NEW SCOOPY FASHION JKT,Tyres,1,1,Observed in Dataset
+NEW SCOOPY FI,Air Filter,10,5,Observed in Dataset
+NEW SCOOPY FI,Battery,3,2,Observed in Dataset
+NEW SCOOPY FI,Brake Fluid,2,1,Observed in Dataset
+NEW SCOOPY FI,Engine Oil,65,39,Observed in Dataset
+NEW SCOOPY FI,Front Brake Pads,4,2,Observed in Dataset
+NEW SCOOPY FI,Gear Oil,12,6,Observed in Dataset
+NEW SCOOPY FI,Rear Brake Shoes / Pads,12,4,Observed in Dataset
+NEW SCOOPY FI,Spark Plug,8,2,Observed in Dataset
+NEW SCOOPY FI,Tyres,4,3,Observed in Dataset
+NEW SCOOPY PRESTIDGE,Engine Oil,13,13,Observed in Dataset
+NEW SCOOPY PRESTIDGE,Tyres,1,1,Observed in Dataset
+NEW SCOOPY PRESTIGE,Air Filter,84,28,Observed in Dataset
+NEW SCOOPY PRESTIGE,Battery,23,16,Observed in Dataset
+NEW SCOOPY PRESTIGE,Brake Fluid,43,9,Observed in Dataset
+NEW SCOOPY PRESTIGE,Engine Oil,673,403,Observed in Dataset
+NEW SCOOPY PRESTIGE,Front Brake Pads,67,31,Observed in Dataset
+NEW SCOOPY PRESTIGE,Gear Oil,270,115,Observed in Dataset
+NEW SCOOPY PRESTIGE,Rear Brake Shoes / Pads,101,29,Observed in Dataset
+NEW SCOOPY PRESTIGE,Spark Plug,107,30,Observed in Dataset
+NEW SCOOPY PRESTIGE,Tyres,15,7,Observed in Dataset
+NEW SCOOPY PRESTIGE JKT,Engine Oil,5,3,Observed in Dataset
+NEW SCOOPY PRESTIGE JKT,Gear Oil,1,1,Observed in Dataset
+NEW SCOOPY SPORTY,Air Filter,54,15,Observed in Dataset
+NEW SCOOPY SPORTY,Battery,1,1,Observed in Dataset
+NEW SCOOPY SPORTY,Brake Fluid,4,1,Observed in Dataset
+NEW SCOOPY SPORTY,Engine Oil,274,150,Observed in Dataset
+NEW SCOOPY SPORTY,Front Brake Pads,10,5,Observed in Dataset
+NEW SCOOPY SPORTY,Gear Oil,133,52,Observed in Dataset
+NEW SCOOPY SPORTY,Rear Brake Shoes / Pads,22,9,Observed in Dataset
+NEW SCOOPY SPORTY,Spark Plug,60,17,Observed in Dataset
+NEW SCOOPY SPORTY,Tyres,7,5,Observed in Dataset
+NEW SCOOPY STYLISH,Air Filter,43,14,Observed in Dataset
+NEW SCOOPY STYLISH,Battery,14,12,Observed in Dataset
+NEW SCOOPY STYLISH,Brake Fluid,22,5,Observed in Dataset
+NEW SCOOPY STYLISH,Engine Oil,438,256,Observed in Dataset
+NEW SCOOPY STYLISH,Front Brake Pads,24,16,Observed in Dataset
+NEW SCOOPY STYLISH,Gear Oil,184,76,Observed in Dataset
+NEW SCOOPY STYLISH,Rear Brake Shoes / Pads,70,26,Observed in Dataset
+NEW SCOOPY STYLISH,Spark Plug,60,17,Observed in Dataset
+NEW SCOOPY STYLISH,Tyres,13,7,Observed in Dataset
+NEW SCOOPY STYLISH JKT,Engine Oil,12,8,Observed in Dataset
+NEW SCOOPY STYLISH JKT,Gear Oil,1,1,Observed in Dataset
+NEW SONIC 150R REPSOL,Engine Oil,2,1,Observed in Dataset
+NEW SONIC 150R SPECIAL,Battery,1,1,Observed in Dataset
+NEW SONIC 150R SPECIAL,Engine Oil,2,2,Observed in Dataset
+NEW SONIC 150R SPECIAL,Tyres,2,2,Observed in Dataset
+NEW SONIC 150R STANDARD,Battery,2,1,Observed in Dataset
+NEW SONIC 150R STANDARD,Engine Oil,6,4,Observed in Dataset
+NEW SUPRA GTR150 EXCLUSIVE,Air Filter,7,3,Observed in Dataset
+NEW SUPRA GTR150 EXCLUSIVE,Battery,5,3,Observed in Dataset
+NEW SUPRA GTR150 EXCLUSIVE,Brake Fluid,3,1,Observed in Dataset
+NEW SUPRA GTR150 EXCLUSIVE,Coolant,3,2,Observed in Dataset
+NEW SUPRA GTR150 EXCLUSIVE,Engine Oil,2,1,Observed in Dataset
+NEW SUPRA GTR150 EXCLUSIVE,Spark Plug,13,1,Observed in Dataset
+NEW SUPRA GTR150 SPORTY,Air Filter,5,2,Observed in Dataset
+NEW SUPRA GTR150 SPORTY,Battery,1,1,Observed in Dataset
+NEW SUPRA GTR150 SPORTY,Coolant,1,1,Observed in Dataset
+NEW SUPRA GTR150 SPORTY,Engine Oil,1,1,Observed in Dataset
+NEW SUPRA GTR150 SPORTY,Front Brake Pads,5,2,Observed in Dataset
+NEW SUPRA GTR150 SPORTY,Rear Brake Shoes / Pads,4,1,Observed in Dataset
+NEW SUPRA GTR150 SPORTY,Spark Plug,4,1,Observed in Dataset
+NEW SUPRA X 125 CW FI MMC,Air Filter,5,2,Observed in Dataset
+NEW SUPRA X 125 CW FI MMC,Engine Oil,25,13,Observed in Dataset
+NEW SUPRA X 125 CW FI MMC,Front Brake Pads,13,3,Observed in Dataset
+NEW SUPRA X 125 CW FI MMC,Spark Plug,3,1,Observed in Dataset
+NEW SUPRA X 125 CW FI MMC,Tyres,1,1,Observed in Dataset
+NEW SUPRA X 125 FI CW,Air Filter,11,3,Observed in Dataset
+NEW SUPRA X 125 FI CW,Battery,2,1,Observed in Dataset
+NEW SUPRA X 125 FI CW,Brake Fluid,6,2,Observed in Dataset
+NEW SUPRA X 125 FI CW,Engine Oil,46,26,Observed in Dataset
+NEW SUPRA X 125 FI CW,Front Brake Pads,11,3,Observed in Dataset
+NEW SUPRA X 125 FI CW,Gear Oil,6,1,Observed in Dataset
+NEW SUPRA X 125 FI CW,Rear Brake Shoes / Pads,6,3,Observed in Dataset
+NEW SUPRA X 125 FI CW,Spark Plug,11,8,Observed in Dataset
+NEW SUPRA X 125 FI CW,Tyres,6,1,Observed in Dataset
+NEW SUPRA X 125 FI SW,Battery,2,2,Observed in Dataset
+NEW SUPRA X 125 FI SW,Brake Fluid,3,1,Observed in Dataset
+NEW SUPRA X 125 FI SW,Engine Oil,22,7,Observed in Dataset
+NEW SUPRA X 125 FI SW,Spark Plug,1,1,Observed in Dataset
+NEW SUPRA X 125 SW FI MMC,Engine Oil,1,1,Observed in Dataset
+NEW SUPRA X 125 SW FI MMC,Spark Plug,1,1,Observed in Dataset
+NEW VARIO,Battery,2,1,Observed in Dataset
+NEW VARIO,Coolant,11,5,Observed in Dataset
+NEW VARIO,Engine Oil,49,29,Observed in Dataset
+NEW VARIO,Front Brake Pads,4,1,Observed in Dataset
+NEW VARIO,Gear Oil,8,4,Observed in Dataset
+NEW VARIO,Rear Brake Shoes / Pads,2,1,Observed in Dataset
+NEW VARIO,Spark Plug,13,8,Observed in Dataset
+NEW VARIO,Tyres,2,1,Observed in Dataset
+NEW VARIO 125 CBS,Air Filter,36,15,Observed in Dataset
+NEW VARIO 125 CBS,Battery,28,5,Observed in Dataset
+NEW VARIO 125 CBS,Brake Fluid,45,10,Observed in Dataset
+NEW VARIO 125 CBS,Coolant,58,25,Observed in Dataset
+NEW VARIO 125 CBS,Engine Oil,327,168,Observed in Dataset
+NEW VARIO 125 CBS,Front Brake Pads,65,12,Observed in Dataset
+NEW VARIO 125 CBS,Gear Oil,121,40,Observed in Dataset
+NEW VARIO 125 CBS,Rear Brake Shoes / Pads,65,14,Observed in Dataset
+NEW VARIO 125 CBS,Spark Plug,25,11,Observed in Dataset
+NEW VARIO 125 CBS,Tyres,29,9,Observed in Dataset
+NEW VARIO 125 CBS ISS,Air Filter,6,3,Observed in Dataset
+NEW VARIO 125 CBS ISS,Battery,1,1,Observed in Dataset
+NEW VARIO 125 CBS ISS,Coolant,7,4,Observed in Dataset
+NEW VARIO 125 CBS ISS,Engine Oil,69,40,Observed in Dataset
+NEW VARIO 125 CBS ISS,Front Brake Pads,1,1,Observed in Dataset
+NEW VARIO 125 CBS ISS,Gear Oil,17,7,Observed in Dataset
+NEW VARIO 125 CBS ISS,Rear Brake Shoes / Pads,11,4,Observed in Dataset
+NEW VARIO 125 CBS ISS,Spark Plug,7,3,Observed in Dataset
+NEW VARIO 125 CBS ISS,Tyres,1,1,Observed in Dataset
+NEW VARIO 125 CBS-ISS,Air Filter,4,1,Observed in Dataset
+NEW VARIO 125 CBS-ISS,Coolant,15,7,Observed in Dataset
+NEW VARIO 125 CBS-ISS,Engine Oil,74,47,Observed in Dataset
+NEW VARIO 125 CBS-ISS,Front Brake Pads,8,2,Observed in Dataset
+NEW VARIO 125 CBS-ISS,Gear Oil,23,6,Observed in Dataset
+NEW VARIO 125 CBS-ISS,Rear Brake Shoes / Pads,11,4,Observed in Dataset
+NEW VARIO 125 CBS-ISS,Spark Plug,4,3,Observed in Dataset
+NEW VARIO 150,Air Filter,50,22,Observed in Dataset
+NEW VARIO 150,Battery,24,10,Observed in Dataset
+NEW VARIO 150,Brake Fluid,28,7,Observed in Dataset
+NEW VARIO 150,Coolant,60,28,Observed in Dataset
+NEW VARIO 150,Engine Oil,400,204,Observed in Dataset
+NEW VARIO 150,Front Brake Pads,67,14,Observed in Dataset
+NEW VARIO 150,Gear Oil,147,50,Observed in Dataset
+NEW VARIO 150,Rear Brake Shoes / Pads,65,17,Observed in Dataset
+NEW VARIO 150,Spark Plug,57,26,Observed in Dataset
+NEW VARIO 150,Tyres,27,14,Observed in Dataset
+NEW VARIO 150 EXCLUSIVE ACCS,Engine Oil,2,1,Observed in Dataset
+NEW VARIO 150 EXCLUSIVE ACCS,Spark Plug,3,1,Observed in Dataset
+NEW VARIO CBS PGM FI,Air Filter,1,1,Observed in Dataset
+NEW VARIO CBS PGM FI,Coolant,3,1,Observed in Dataset
+NEW VARIO CBS PGM FI,Engine Oil,11,7,Observed in Dataset
+NEW VARIO CBS PGM FI,Gear Oil,4,2,Observed in Dataset
+NEW VARIO CBS PGM FI,Rear Brake Shoes / Pads,1,1,Observed in Dataset
+NEW VARIO CBS PGM FI,Tyres,2,1,Observed in Dataset
+NEW VARIO ESP CBS,Air Filter,2,1,Observed in Dataset
+NEW VARIO ESP CBS,Engine Oil,9,5,Observed in Dataset
+NEW VARIO ESP CBS,Front Brake Pads,3,1,Observed in Dataset
+NEW VARIO ESP CBS,Gear Oil,5,2,Observed in Dataset
+NEW VARIO ESP CBS,Rear Brake Shoes / Pads,3,1,Observed in Dataset
+NEW VARIO ESP CBS,Spark Plug,6,2,Observed in Dataset
+NEW VARIO ESP CBS ADVANCE,Battery,2,2,Observed in Dataset
+NEW VARIO ESP CBS ADVANCE,Brake Fluid,4,2,Observed in Dataset
+NEW VARIO ESP CBS ADVANCE,Coolant,1,1,Observed in Dataset
+NEW VARIO ESP CBS ADVANCE,Engine Oil,20,12,Observed in Dataset
+NEW VARIO ESP CBS ADVANCE,Gear Oil,11,4,Observed in Dataset
+NEW VARIO ESP CBS ADVANCE,Rear Brake Shoes / Pads,2,1,Observed in Dataset
+NEW VARIO ESP CBS ADVANCE,Spark Plug,3,3,Observed in Dataset
+NEW VARIO ESP CBS ADVANCE,Tyres,1,1,Observed in Dataset
+NEW VARIO ESP CBS ISS,Engine Oil,8,2,Observed in Dataset
+NEW VARIO ESP CBS ISS,Front Brake Pads,7,1,Observed in Dataset
+NEW VARIO ESP CBS ISS,Gear Oil,1,1,Observed in Dataset
+NEW VARIO ESP CBS ISS,Rear Brake Shoes / Pads,10,3,Observed in Dataset
+NEW VARIO ESP CBS ISS,Spark Plug,1,1,Observed in Dataset
+NEW VARIO ESP CBS ISS ADVA,Air Filter,2,1,Observed in Dataset
+NEW VARIO ESP CBS ISS ADVA,Engine Oil,9,5,Observed in Dataset
+NEW VARIO ESP CBS ISS ADVA,Front Brake Pads,4,1,Observed in Dataset
+NEW VARIO ESP CBS ISS ADVA,Spark Plug,6,2,Observed in Dataset
+NEW VARIO TECHNO CBS,Brake Fluid,3,1,Observed in Dataset
+NEW VARIO TECHNO CBS,Coolant,3,1,Observed in Dataset
+NEW VARIO TECHNO CBS,Engine Oil,4,2,Observed in Dataset
+NEW VARIO TECHNO CBS,Front Brake Pads,2,1,Observed in Dataset
+NEW VARIO TECHNO CBS,Gear Oil,6,2,Observed in Dataset
+NEW VARIO TECHNO CBS,Tyres,7,2,Observed in Dataset
+NEW VARIO TECHNO PGM FI,Air Filter,16,7,Observed in Dataset
+NEW VARIO TECHNO PGM FI,Battery,8,7,Observed in Dataset
+NEW VARIO TECHNO PGM FI,Brake Fluid,20,5,Observed in Dataset
+NEW VARIO TECHNO PGM FI,Coolant,34,20,Observed in Dataset
+NEW VARIO TECHNO PGM FI,Engine Oil,227,131,Observed in Dataset
+NEW VARIO TECHNO PGM FI,Front Brake Pads,49,16,Observed in Dataset
+NEW VARIO TECHNO PGM FI,Gear Oil,59,26,Observed in Dataset
+NEW VARIO TECHNO PGM FI,Rear Brake Shoes / Pads,42,16,Observed in Dataset
+NEW VARIO TECHNO PGM FI,Spark Plug,12,8,Observed in Dataset
+NEW VARIO TECHNO PGM FI,Tyres,8,4,Observed in Dataset
+PCX,Air Filter,2,2,Observed in Dataset
+PCX,Battery,2,1,Observed in Dataset
+PCX,Brake Fluid,2,1,Observed in Dataset
+PCX,Coolant,12,6,Observed in Dataset
+PCX,Engine Oil,106,65,Observed in Dataset
+PCX,Front Brake Pads,4,1,Observed in Dataset
+PCX,Gear Oil,25,11,Observed in Dataset
+PCX,Rear Brake Shoes / Pads,4,3,Observed in Dataset
+PCX,Spark Plug,1,1,Observed in Dataset
+PCX 150,Air Filter,5,2,Observed in Dataset
+PCX 150,Battery,4,2,Observed in Dataset
+PCX 150,Coolant,5,3,Observed in Dataset
+PCX 150,Engine Oil,98,41,Observed in Dataset
+PCX 150,Front Brake Pads,1,1,Observed in Dataset
+PCX 150,Gear Oil,34,5,Observed in Dataset
+PCX 150,Rear Brake Shoes / Pads,5,3,Observed in Dataset
+PCX 160 ABS,Air Filter,38,17,Observed in Dataset
+PCX 160 ABS,Battery,29,8,Observed in Dataset
+PCX 160 ABS,Brake Fluid,19,4,Observed in Dataset
+PCX 160 ABS,Coolant,122,45,Observed in Dataset
+PCX 160 ABS,Engine Oil,569,373,Observed in Dataset
+PCX 160 ABS,Front Brake Pads,121,40,Observed in Dataset
+PCX 160 ABS,Gear Oil,153,86,Observed in Dataset
+PCX 160 ABS,Rear Brake Shoes / Pads,76,32,Observed in Dataset
+PCX 160 ABS,Spark Plug,4,3,Observed in Dataset
+PCX 160 ABS,Tyres,11,6,Observed in Dataset
+PCX 160 CBS,Air Filter,94,34,Observed in Dataset
+PCX 160 CBS,Battery,57,19,Observed in Dataset
+PCX 160 CBS,Brake Fluid,49,9,Observed in Dataset
+PCX 160 CBS,Coolant,215,71,Observed in Dataset
+PCX 160 CBS,Engine Oil,911,601,Observed in Dataset
+PCX 160 CBS,Front Brake Pads,177,49,Observed in Dataset
+PCX 160 CBS,Gear Oil,283,155,Observed in Dataset
+PCX 160 CBS,Rear Brake Shoes / Pads,69,30,Observed in Dataset
+PCX 160 CBS,Spark Plug,33,5,Observed in Dataset
+PCX 160 CBS,Tyres,31,3,Observed in Dataset
+PCX 160 E:HEV,Engine Oil,3,1,Observed in Dataset
+PCX HYBRID,Brake Fluid,1,1,Observed in Dataset
+PCX HYBRID,Coolant,1,1,Observed in Dataset
+PCX HYBRID,Engine Oil,26,12,Observed in Dataset
+PCX160 ABS,Coolant,3,3,Observed in Dataset
+PCX160 ABS,Engine Oil,93,92,Observed in Dataset
+PCX160 ABS,Front Brake Pads,1,1,Observed in Dataset
+PCX160 ABS,Gear Oil,8,8,Observed in Dataset
+PCX160 CBS,Air Filter,2,1,Observed in Dataset
+PCX160 CBS,Coolant,16,13,Observed in Dataset
+PCX160 CBS,Engine Oil,331,319,Observed in Dataset
+PCX160 CBS,Front Brake Pads,3,1,Observed in Dataset
+PCX160 CBS,Gear Oil,29,25,Observed in Dataset
+PCX160 CBS,Rear Brake Shoes / Pads,3,1,Observed in Dataset
+PCX160 ROADSYNC,Air Filter,4,1,Observed in Dataset
+PCX160 ROADSYNC,Brake Fluid,4,1,Observed in Dataset
+PCX160 ROADSYNC,Coolant,8,4,Observed in Dataset
+PCX160 ROADSYNC,Engine Oil,117,113,Observed in Dataset
+PCX160 ROADSYNC,Gear Oil,14,11,Observed in Dataset
+PCX160 ROADSYNC,Spark Plug,4,1,Observed in Dataset
+REVO,Battery,1,1,Observed in Dataset
+REVO,Brake Fluid,3,1,Observed in Dataset
+REVO,Engine Oil,22,15,Observed in Dataset
+REVO,Front Brake Pads,3,1,Observed in Dataset
+REVO,Spark Plug,5,2,Observed in Dataset
+REVO 110 CAST WHEEL,Brake Fluid,3,1,Observed in Dataset
+REVO 110 CAST WHEEL,Engine Oil,28,10,Observed in Dataset
+REVO 110 CAST WHEEL,Front Brake Pads,15,2,Observed in Dataset
+REVO 110 CAST WHEEL,Gear Oil,1,1,Observed in Dataset
+REVO 110 CAST WHEEL,Spark Plug,7,2,Observed in Dataset
+REVO 110 SPOKE WHEEL,Battery,11,2,Observed in Dataset
+REVO 110 SPOKE WHEEL,Brake Fluid,8,2,Observed in Dataset
+REVO 110 SPOKE WHEEL,Engine Oil,36,13,Observed in Dataset
+REVO 110 SPOKE WHEEL,Front Brake Pads,10,2,Observed in Dataset
+REVO 110 SPOKE WHEEL,Spark Plug,17,3,Observed in Dataset
+REVO 110 SPOKE WHEEL,Tyres,7,2,Observed in Dataset
+REVO AT,Engine Oil,2,1,Observed in Dataset
+REVO CAST WHEEL,Engine Oil,4,3,Observed in Dataset
+REVO CAST WHEEL,Spark Plug,1,1,Observed in Dataset
+REVO CW,Engine Oil,6,4,Observed in Dataset
+REVO CW,Spark Plug,3,1,Observed in Dataset
+REVO CW FI,Air Filter,6,2,Observed in Dataset
+REVO CW FI,Battery,1,1,Observed in Dataset
+REVO CW FI,Brake Fluid,3,3,Observed in Dataset
+REVO CW FI,Engine Oil,36,24,Observed in Dataset
+REVO CW FI,Front Brake Pads,1,1,Observed in Dataset
+REVO CW FI,Spark Plug,2,2,Observed in Dataset
+REVO CW FI,Tyres,1,1,Observed in Dataset
+REVO DISK BRAKE,Engine Oil,5,5,Observed in Dataset
+REVO FIT,Air Filter,20,5,Observed in Dataset
+REVO FIT,Battery,11,4,Observed in Dataset
+REVO FIT,Brake Fluid,13,3,Observed in Dataset
+REVO FIT,Engine Oil,270,126,Observed in Dataset
+REVO FIT,Front Brake Pads,127,31,Observed in Dataset
+REVO FIT,Gear Oil,4,3,Observed in Dataset
+REVO FIT,Rear Brake Shoes / Pads,1,1,Observed in Dataset
+REVO FIT,Spark Plug,144,44,Observed in Dataset
+REVO FIT,Tyres,41,9,Observed in Dataset
+REVO FIT FI,Air Filter,8,2,Observed in Dataset
+REVO FIT FI,Battery,1,1,Observed in Dataset
+REVO FIT FI,Brake Fluid,2,1,Observed in Dataset
+REVO FIT FI,Engine Oil,55,33,Observed in Dataset
+REVO FIT FI,Front Brake Pads,7,2,Observed in Dataset
+REVO FIT FI,Spark Plug,22,10,Observed in Dataset
+REVO SPOKE,Engine Oil,7,4,Observed in Dataset
+REVO SPOKE,Front Brake Pads,2,1,Observed in Dataset
+REVO SPOKE,Gear Oil,1,1,Observed in Dataset
+REVO SW FI,Air Filter,4,1,Observed in Dataset
+REVO SW FI,Engine Oil,9,5,Observed in Dataset
+REVO SW FI,Spark Plug,5,2,Observed in Dataset
+REVO X,Battery,1,1,Observed in Dataset
+REVO X,Brake Fluid,6,2,Observed in Dataset
+REVO X,Engine Oil,44,25,Observed in Dataset
+REVO X,Front Brake Pads,16,5,Observed in Dataset
+REVO X,Spark Plug,3,3,Observed in Dataset
+REVO X,Tyres,9,4,Observed in Dataset
+SCOOPY,Air Filter,2,1,Observed in Dataset
+SCOOPY,Battery,7,2,Observed in Dataset
+SCOOPY,Brake Fluid,3,2,Observed in Dataset
+SCOOPY,Engine Oil,60,34,Observed in Dataset
+SCOOPY,Front Brake Pads,12,4,Observed in Dataset
+SCOOPY,Gear Oil,31,11,Observed in Dataset
+SCOOPY,Rear Brake Shoes / Pads,8,3,Observed in Dataset
+SCOOPY,Spark Plug,12,5,Observed in Dataset
+SCOOPY,Tyres,1,1,Observed in Dataset
+SCOOPY ENERGETIC,Engine Oil,85,83,Observed in Dataset
+SCOOPY ENERGETIC,Gear Oil,3,3,Observed in Dataset
+SCOOPY ESP,Air Filter,38,12,Observed in Dataset
+SCOOPY ESP,Battery,19,13,Observed in Dataset
+SCOOPY ESP,Brake Fluid,5,3,Observed in Dataset
+SCOOPY ESP,Engine Oil,181,88,Observed in Dataset
+SCOOPY ESP,Front Brake Pads,19,6,Observed in Dataset
+SCOOPY ESP,Gear Oil,71,27,Observed in Dataset
+SCOOPY ESP,Rear Brake Shoes / Pads,23,9,Observed in Dataset
+SCOOPY ESP,Spark Plug,6,4,Observed in Dataset
+SCOOPY ESP,Tyres,8,4,Observed in Dataset
+SCOOPY FASHION,Engine Oil,68,68,Observed in Dataset
+SCOOPY FASHION,Gear Oil,1,1,Observed in Dataset
+SCOOPY FI,Air Filter,68,15,Observed in Dataset
+SCOOPY FI,Battery,19,9,Observed in Dataset
+SCOOPY FI,Brake Fluid,9,2,Observed in Dataset
+SCOOPY FI,Coolant,1,1,Observed in Dataset
+SCOOPY FI,Engine Oil,185,85,Observed in Dataset
+SCOOPY FI,Front Brake Pads,48,9,Observed in Dataset
+SCOOPY FI,Gear Oil,79,24,Observed in Dataset
+SCOOPY FI,Rear Brake Shoes / Pads,20,7,Observed in Dataset
+SCOOPY FI,Spark Plug,37,11,Observed in Dataset
+SCOOPY FI,Tyres,6,4,Observed in Dataset
+SCOOPY PRESTIGE,Air Filter,1,1,Observed in Dataset
+SCOOPY PRESTIGE,Battery,1,1,Observed in Dataset
+SCOOPY PRESTIGE,Engine Oil,373,366,Observed in Dataset
+SCOOPY PRESTIGE,Gear Oil,15,12,Observed in Dataset
+SCOOPY STYLISH,Engine Oil,192,189,Observed in Dataset
+SCOOPY STYLISH,Front Brake Pads,1,1,Observed in Dataset
+SCOOPY STYLISH,Gear Oil,9,7,Observed in Dataset
+SONIC 150R,Battery,4,1,Observed in Dataset
+SONIC 150R,Brake Fluid,4,1,Observed in Dataset
+SONIC 150R,Coolant,6,2,Observed in Dataset
+SONIC 150R,Engine Oil,8,5,Observed in Dataset
+SONIC 150R,Front Brake Pads,1,1,Observed in Dataset
+SONIC 150R,Spark Plug,1,1,Observed in Dataset
+SONIC 150R HRR,Battery,2,1,Observed in Dataset
+SONIC 150R HRR,Engine Oil,6,3,Observed in Dataset
+SONIC 150R MATTE BLACK,Battery,1,1,Observed in Dataset
+SONIC 150R MATTE BLACK,Engine Oil,4,2,Observed in Dataset
+SONIC 150R MATTE BLACK,Spark Plug,4,2,Observed in Dataset
+SONIC 150R MATTE BLACK,Tyres,2,2,Observed in Dataset
+SPACY CW HELM IN,Engine Oil,13,7,Observed in Dataset
+SPACY CW HELM IN,Front Brake Pads,2,1,Observed in Dataset
+SPACY CW HELM IN,Gear Oil,8,3,Observed in Dataset
+SPACY CW HELM IN,Rear Brake Shoes / Pads,4,1,Observed in Dataset
+SPACY CW HELM IN,Spark Plug,1,1,Observed in Dataset
+SPACY CW HELM IN FI,Battery,5,5,Observed in Dataset
+SPACY CW HELM IN FI,Coolant,1,1,Observed in Dataset
+SPACY CW HELM IN FI,Engine Oil,58,32,Observed in Dataset
+SPACY CW HELM IN FI,Front Brake Pads,4,3,Observed in Dataset
+SPACY CW HELM IN FI,Gear Oil,16,6,Observed in Dataset
+SPACY CW HELM IN FI,Rear Brake Shoes / Pads,7,4,Observed in Dataset
+SPACY CW HELM IN FI,Spark Plug,8,4,Observed in Dataset
+SPACY SPOKE WHEEL,Engine Oil,7,3,Observed in Dataset
+SPACY SPOKE WHEEL,Spark Plug,6,2,Observed in Dataset
+STYLO 160 ABS,Battery,3,3,Observed in Dataset
+STYLO 160 ABS,Brake Fluid,1,1,Observed in Dataset
+STYLO 160 ABS,Coolant,7,3,Observed in Dataset
+STYLO 160 ABS,Engine Oil,165,141,Observed in Dataset
+STYLO 160 ABS,Front Brake Pads,1,1,Observed in Dataset
+STYLO 160 ABS,Gear Oil,13,8,Observed in Dataset
+STYLO 160 ABS,Rear Brake Shoes / Pads,7,3,Observed in Dataset
+STYLO 160 CBS,Battery,2,2,Observed in Dataset
+STYLO 160 CBS,Coolant,10,6,Observed in Dataset
+STYLO 160 CBS,Engine Oil,138,129,Observed in Dataset
+STYLO 160 CBS,Front Brake Pads,4,2,Observed in Dataset
+STYLO 160 CBS,Gear Oil,9,6,Observed in Dataset
+STYLO 160 CBS,Rear Brake Shoes / Pads,6,2,Observed in Dataset
+SUPRA,Engine Oil,1,1,Observed in Dataset
+SUPRA FIT,Engine Oil,11,7,Observed in Dataset
+SUPRA FIT,Gear Oil,3,1,Observed in Dataset
+SUPRA FIT,Rear Brake Shoes / Pads,1,1,Observed in Dataset
+SUPRA FIT,Spark Plug,6,3,Observed in Dataset
+SUPRA FIT D,Engine Oil,11,4,Observed in Dataset
+SUPRA FIT DISCBRAKE,Engine Oil,1,1,Observed in Dataset
+SUPRA FIT DISKBRAKE,Brake Fluid,2,1,Observed in Dataset
+SUPRA FIT DISKBRAKE,Coolant,1,1,Observed in Dataset
+SUPRA FIT DISKBRAKE,Engine Oil,3,2,Observed in Dataset
+SUPRA FIT DISKBRAKE,Front Brake Pads,2,1,Observed in Dataset
+SUPRA FIT DISKBRAKE,Spark Plug,1,1,Observed in Dataset
+SUPRA GTR 150,Air Filter,3,1,Observed in Dataset
+SUPRA GTR 150,Engine Oil,4,2,Observed in Dataset
+SUPRA GTR 150,Spark Plug,4,2,Observed in Dataset
+SUPRA X,Battery,2,1,Observed in Dataset
+SUPRA X,Engine Oil,34,18,Observed in Dataset
+SUPRA X,Front Brake Pads,5,2,Observed in Dataset
+SUPRA X,Spark Plug,5,3,Observed in Dataset
+SUPRA X 125 CW,Air Filter,5,2,Observed in Dataset
+SUPRA X 125 CW,Brake Fluid,7,4,Observed in Dataset
+SUPRA X 125 CW,Engine Oil,73,53,Observed in Dataset
+SUPRA X 125 CW,Front Brake Pads,11,6,Observed in Dataset
+SUPRA X 125 CW,Rear Brake Shoes / Pads,3,1,Observed in Dataset
+SUPRA X 125 CW,Spark Plug,10,6,Observed in Dataset
+SUPRA X 125 CW,Tyres,2,1,Observed in Dataset
+SUPRA X 125 CW HELM IN,Air Filter,2,1,Observed in Dataset
+SUPRA X 125 CW HELM IN,Battery,2,1,Observed in Dataset
+SUPRA X 125 CW HELM IN,Brake Fluid,2,1,Observed in Dataset
+SUPRA X 125 CW HELM IN,Engine Oil,14,3,Observed in Dataset
+SUPRA X 125 CW HELM IN,Front Brake Pads,2,1,Observed in Dataset
+SUPRA X 125 CW HELM IN,Rear Brake Shoes / Pads,10,1,Observed in Dataset
+SUPRA X 125 CW HELM IN,Spark Plug,2,1,Observed in Dataset
+SUPRA X 125 CW MMC,Air Filter,16,5,Observed in Dataset
+SUPRA X 125 CW MMC,Battery,7,5,Observed in Dataset
+SUPRA X 125 CW MMC,Coolant,1,1,Observed in Dataset
+SUPRA X 125 CW MMC,Engine Oil,154,99,Observed in Dataset
+SUPRA X 125 CW MMC,Front Brake Pads,43,16,Observed in Dataset
+SUPRA X 125 CW MMC,Rear Brake Shoes / Pads,17,7,Observed in Dataset
+SUPRA X 125 CW MMC,Spark Plug,37,17,Observed in Dataset
+SUPRA X 125 CW MMC,Tyres,8,4,Observed in Dataset
+SUPRA X 125 DISK BRAKE,Air Filter,1,1,Observed in Dataset
+SUPRA X 125 DISK BRAKE,Engine Oil,8,6,Observed in Dataset
+SUPRA X 125 HELM IN FI,Air Filter,20,4,Observed in Dataset
+SUPRA X 125 HELM IN FI,Battery,1,1,Observed in Dataset
+SUPRA X 125 HELM IN FI,Brake Fluid,7,2,Observed in Dataset
+SUPRA X 125 HELM IN FI,Engine Oil,49,26,Observed in Dataset
+SUPRA X 125 HELM IN FI,Front Brake Pads,18,4,Observed in Dataset
+SUPRA X 125 HELM IN FI,Gear Oil,1,1,Observed in Dataset
+SUPRA X 125 HELM IN FI,Rear Brake Shoes / Pads,17,4,Observed in Dataset
+SUPRA X 125 HELM IN FI,Spark Plug,20,5,Observed in Dataset
+SUPRA X 125 PGM FI,Engine Oil,2,2,Observed in Dataset
+SUPRA X 125 PGM FI,Spark Plug,2,1,Observed in Dataset
+SUPRA X 125 PGM FI CW,Engine Oil,2,2,Observed in Dataset
+SUPRA X 125 PGM FI CW DD,Brake Fluid,3,1,Observed in Dataset
+SUPRA X 125 PGM FI CW DD,Engine Oil,5,2,Observed in Dataset
+SUPRA X 125 PGM FI CW DD,Spark Plug,3,1,Observed in Dataset
+SUPRA X 125 R DD,Battery,11,5,Observed in Dataset
+SUPRA X 125 R DD,Engine Oil,88,54,Observed in Dataset
+SUPRA X 125 R DD,Front Brake Pads,1,1,Observed in Dataset
+SUPRA X 125 R DD,Gear Oil,2,2,Observed in Dataset
+SUPRA X 125 R DD,Spark Plug,20,12,Observed in Dataset
+SUPRA X 125 R DD,Tyres,12,3,Observed in Dataset
+SUPRA X 125 SW,Brake Fluid,1,1,Observed in Dataset
+SUPRA X 125 SW,Engine Oil,4,2,Observed in Dataset
+SUPRA X 125 SW,Front Brake Pads,1,1,Observed in Dataset
+SUPRA X 125 SW,Spark Plug,1,1,Observed in Dataset
+SUPRA X 125 SW MMC,Air Filter,16,1,Observed in Dataset
+SUPRA X 125 SW MMC,Brake Fluid,16,1,Observed in Dataset
+SUPRA X 125 SW MMC,Engine Oil,8,7,Observed in Dataset
+SUPRA X 125 SW MMC,Front Brake Pads,16,1,Observed in Dataset
+SUPRA X 125 SW MMC,Rear Brake Shoes / Pads,2,2,Observed in Dataset
+SUPRA X 125-R,Engine Oil,6,4,Observed in Dataset
+SUPRA X 125-R,Spark Plug,2,1,Observed in Dataset
+TIGER,Engine Oil,2,1,Observed in Dataset
+TIGER,Gear Oil,2,1,Observed in Dataset
+TIGER CAST WHEEL,Engine Oil,5,3,Observed in Dataset
+TIGER CAST WHEEL,Tyres,1,1,Observed in Dataset
+TIGER STD,Brake Fluid,2,1,Observed in Dataset
+TIGER STD,Engine Oil,1,1,Observed in Dataset
+TIGER STD,Rear Brake Shoes / Pads,2,1,Observed in Dataset
+VARIO 110 CBS,Air Filter,4,2,Observed in Dataset
+VARIO 110 CBS,Battery,4,3,Observed in Dataset
+VARIO 110 CBS,Brake Fluid,7,2,Observed in Dataset
+VARIO 110 CBS,Coolant,10,4,Observed in Dataset
+VARIO 110 CBS,Engine Oil,81,44,Observed in Dataset
+VARIO 110 CBS,Front Brake Pads,26,8,Observed in Dataset
+VARIO 110 CBS,Gear Oil,16,8,Observed in Dataset
+VARIO 110 CBS,Rear Brake Shoes / Pads,30,9,Observed in Dataset
+VARIO 110 CBS,Spark Plug,14,6,Observed in Dataset
+VARIO 110 CBS,Tyres,10,3,Observed in Dataset
+VARIO 110 CBS ISS,Air Filter,4,2,Observed in Dataset
+VARIO 110 CBS ISS,Brake Fluid,1,1,Observed in Dataset
+VARIO 110 CBS ISS,Coolant,3,1,Observed in Dataset
+VARIO 110 CBS ISS,Engine Oil,37,21,Observed in Dataset
+VARIO 110 CBS ISS,Front Brake Pads,2,1,Observed in Dataset
+VARIO 110 CBS ISS,Gear Oil,13,5,Observed in Dataset
+VARIO 110 CBS ISS,Rear Brake Shoes / Pads,6,3,Observed in Dataset
+VARIO 110 CBS ISS,Spark Plug,7,4,Observed in Dataset
+VARIO 125 CBS,Air Filter,85,32,Observed in Dataset
+VARIO 125 CBS,Battery,39,18,Observed in Dataset
+VARIO 125 CBS,Brake Fluid,57,18,Observed in Dataset
+VARIO 125 CBS,Coolant,148,56,Observed in Dataset
+VARIO 125 CBS,Engine Oil,1078,702,Observed in Dataset
+VARIO 125 CBS,Front Brake Pads,117,41,Observed in Dataset
+VARIO 125 CBS,Gear Oil,272,120,Observed in Dataset
+VARIO 125 CBS,Rear Brake Shoes / Pads,178,71,Observed in Dataset
+VARIO 125 CBS,Spark Plug,66,33,Observed in Dataset
+VARIO 125 CBS,Tyres,73,16,Observed in Dataset
+VARIO 125 CBS ISS,Air Filter,39,22,Observed in Dataset
+VARIO 125 CBS ISS,Battery,39,14,Observed in Dataset
+VARIO 125 CBS ISS,Brake Fluid,31,10,Observed in Dataset
+VARIO 125 CBS ISS,Coolant,96,46,Observed in Dataset
+VARIO 125 CBS ISS,Engine Oil,894,598,Observed in Dataset
+VARIO 125 CBS ISS,Front Brake Pads,77,24,Observed in Dataset
+VARIO 125 CBS ISS,Gear Oil,279,122,Observed in Dataset
+VARIO 125 CBS ISS,Rear Brake Shoes / Pads,97,36,Observed in Dataset
+VARIO 125 CBS ISS,Spark Plug,42,23,Observed in Dataset
+VARIO 125 CBS ISS,Tyres,50,17,Observed in Dataset
+VARIO 125 CBS ISS SP,Air Filter,16,8,Observed in Dataset
+VARIO 125 CBS ISS SP,Battery,1,1,Observed in Dataset
+VARIO 125 CBS ISS SP,Brake Fluid,4,1,Observed in Dataset
+VARIO 125 CBS ISS SP,Coolant,16,8,Observed in Dataset
+VARIO 125 CBS ISS SP,Engine Oil,124,78,Observed in Dataset
+VARIO 125 CBS ISS SP,Front Brake Pads,1,1,Observed in Dataset
+VARIO 125 CBS ISS SP,Gear Oil,46,23,Observed in Dataset
+VARIO 125 CBS ISS SP,Rear Brake Shoes / Pads,12,6,Observed in Dataset
+VARIO 125 CBS ISS SP,Spark Plug,3,3,Observed in Dataset
+VARIO 125 CBS ISS SP,Tyres,4,1,Observed in Dataset
+VARIO 125 CBS MMC,Air Filter,1,1,Observed in Dataset
+VARIO 125 CBS MMC,Battery,19,5,Observed in Dataset
+VARIO 125 CBS MMC,Brake Fluid,25,5,Observed in Dataset
+VARIO 125 CBS MMC,Coolant,14,5,Observed in Dataset
+VARIO 125 CBS MMC,Engine Oil,120,57,Observed in Dataset
+VARIO 125 CBS MMC,Front Brake Pads,31,8,Observed in Dataset
+VARIO 125 CBS MMC,Gear Oil,38,12,Observed in Dataset
+VARIO 125 CBS MMC,Rear Brake Shoes / Pads,17,7,Observed in Dataset
+VARIO 125 CBS MMC,Spark Plug,9,7,Observed in Dataset
+VARIO 125 CBS MMC,Tyres,2,2,Observed in Dataset
+VARIO 125 CBS-ISS MMC,Air Filter,12,4,Observed in Dataset
+VARIO 125 CBS-ISS MMC,Battery,17,4,Observed in Dataset
+VARIO 125 CBS-ISS MMC,Brake Fluid,14,1,Observed in Dataset
+VARIO 125 CBS-ISS MMC,Coolant,19,6,Observed in Dataset
+VARIO 125 CBS-ISS MMC,Engine Oil,107,45,Observed in Dataset
+VARIO 125 CBS-ISS MMC,Front Brake Pads,29,7,Observed in Dataset
+VARIO 125 CBS-ISS MMC,Gear Oil,26,9,Observed in Dataset
+VARIO 125 CBS-ISS MMC,Rear Brake Shoes / Pads,23,4,Observed in Dataset
+VARIO 125 CBS-ISS MMC,Spark Plug,5,3,Observed in Dataset
+VARIO 125 CBS-ISS MMC,Tyres,9,6,Observed in Dataset
+VARIO 150,Air Filter,109,38,Observed in Dataset
+VARIO 150,Battery,59,23,Observed in Dataset
+VARIO 150,Brake Fluid,52,8,Observed in Dataset
+VARIO 150,Coolant,155,58,Observed in Dataset
+VARIO 150,Engine Oil,785,413,Observed in Dataset
+VARIO 150,Front Brake Pads,129,40,Observed in Dataset
+VARIO 150,Gear Oil,285,107,Observed in Dataset
+VARIO 150,Rear Brake Shoes / Pads,162,52,Observed in Dataset
+VARIO 150,Spark Plug,71,34,Observed in Dataset
+VARIO 150,Tyres,45,16,Observed in Dataset
+VARIO 150 MMC,Air Filter,12,6,Observed in Dataset
+VARIO 150 MMC,Battery,9,5,Observed in Dataset
+VARIO 150 MMC,Brake Fluid,1,1,Observed in Dataset
+VARIO 150 MMC,Coolant,27,13,Observed in Dataset
+VARIO 150 MMC,Engine Oil,156,85,Observed in Dataset
+VARIO 150 MMC,Front Brake Pads,28,9,Observed in Dataset
+VARIO 150 MMC,Gear Oil,64,25,Observed in Dataset
+VARIO 150 MMC,Rear Brake Shoes / Pads,32,11,Observed in Dataset
+VARIO 150 MMC,Spark Plug,10,5,Observed in Dataset
+VARIO 150 MMC,Tyres,3,3,Observed in Dataset
+VARIO 150 NEW ACC,Battery,1,1,Observed in Dataset
+VARIO 150 NEW ACC,Engine Oil,5,4,Observed in Dataset
+VARIO 150 NEW ACC,Rear Brake Shoes / Pads,1,1,Observed in Dataset
+VARIO 150 SPORTY,Air Filter,3,2,Observed in Dataset
+VARIO 150 SPORTY,Battery,1,1,Observed in Dataset
+VARIO 150 SPORTY,Coolant,8,4,Observed in Dataset
+VARIO 150 SPORTY,Engine Oil,70,38,Observed in Dataset
+VARIO 150 SPORTY,Front Brake Pads,3,1,Observed in Dataset
+VARIO 150 SPORTY,Gear Oil,20,11,Observed in Dataset
+VARIO 150 SPORTY,Rear Brake Shoes / Pads,15,5,Observed in Dataset
+VARIO 150 SPORTY,Spark Plug,6,3,Observed in Dataset
+VARIO 150 SPORTY,Tyres,1,1,Observed in Dataset
+VARIO 150 SPORTY NEW ACC,Engine Oil,3,2,Observed in Dataset
+VARIO 150 SPORTY NEW ACC,Front Brake Pads,2,1,Observed in Dataset
+VARIO 160 ABS,Air Filter,27,6,Observed in Dataset
+VARIO 160 ABS,Battery,4,3,Observed in Dataset
+VARIO 160 ABS,Brake Fluid,3,1,Observed in Dataset
+VARIO 160 ABS,Coolant,31,13,Observed in Dataset
+VARIO 160 ABS,Engine Oil,224,153,Observed in Dataset
+VARIO 160 ABS,Front Brake Pads,29,15,Observed in Dataset
+VARIO 160 ABS,Gear Oil,55,26,Observed in Dataset
+VARIO 160 ABS,Rear Brake Shoes / Pads,32,12,Observed in Dataset
+VARIO 160 ABS,Spark Plug,8,1,Observed in Dataset
+VARIO 160 ABS,Tyres,6,4,Observed in Dataset
+VARIO 160 CBS,Air Filter,37,12,Observed in Dataset
+VARIO 160 CBS,Battery,17,7,Observed in Dataset
+VARIO 160 CBS,Brake Fluid,13,4,Observed in Dataset
+VARIO 160 CBS,Coolant,14,11,Observed in Dataset
+VARIO 160 CBS,Engine Oil,591,431,Observed in Dataset
+VARIO 160 CBS,Front Brake Pads,85,37,Observed in Dataset
+VARIO 160 CBS,Gear Oil,128,64,Observed in Dataset
+VARIO 160 CBS,Rear Brake Shoes / Pads,59,23,Observed in Dataset
+VARIO 160 CBS,Spark Plug,2,1,Observed in Dataset
+VARIO 160 CBS,Tyres,24,5,Observed in Dataset
+VARIO CAST WHEEL,Battery,11,1,Observed in Dataset
+VARIO CAST WHEEL,Brake Fluid,13,3,Observed in Dataset
+VARIO CAST WHEEL,Coolant,22,7,Observed in Dataset
+VARIO CAST WHEEL,Engine Oil,59,27,Observed in Dataset
+VARIO CAST WHEEL,Front Brake Pads,16,2,Observed in Dataset
+VARIO CAST WHEEL,Gear Oil,15,5,Observed in Dataset
+VARIO CAST WHEEL,Rear Brake Shoes / Pads,18,3,Observed in Dataset
+VARIO CAST WHEEL,Spark Plug,28,10,Observed in Dataset
+VARIO CAST WHEEL,Tyres,25,2,Observed in Dataset
+VARIO ESP CBS ADV MMC,Air Filter,1,1,Observed in Dataset
+VARIO ESP CBS ADV MMC,Engine Oil,8,7,Observed in Dataset
+VARIO ESP CBS ADV MMC,Spark Plug,2,2,Observed in Dataset
+VARIO ESP CBS ISS ADV MMC,Battery,1,1,Observed in Dataset
+VARIO ESP CBS ISS MMC,Engine Oil,1,1,Observed in Dataset
+VARIO ESP CBS MMC,Engine Oil,8,2,Observed in Dataset
+VARIO ESP CBS MMC,Gear Oil,8,2,Observed in Dataset
+VARIO ESP CBS MMC,Spark Plug,5,1,Observed in Dataset
+VARIO FI,Air Filter,11,3,Observed in Dataset
+VARIO FI,Battery,8,6,Observed in Dataset
+VARIO FI,Brake Fluid,2,2,Observed in Dataset
+VARIO FI,Coolant,3,2,Observed in Dataset
+VARIO FI,Engine Oil,165,104,Observed in Dataset
+VARIO FI,Front Brake Pads,10,4,Observed in Dataset
+VARIO FI,Gear Oil,26,16,Observed in Dataset
+VARIO FI,Rear Brake Shoes / Pads,17,4,Observed in Dataset
+VARIO FI,Spark Plug,6,5,Observed in Dataset
+VARIO FI,Tyres,6,3,Observed in Dataset
+VARIO SPOKE WHEEL,Engine Oil,3,3,Observed in Dataset
+VARIO SPOKE WHEEL,Front Brake Pads,1,1,Observed in Dataset
+VARIO TECHNO,Air Filter,2,2,Observed in Dataset
+VARIO TECHNO,Brake Fluid,7,2,Observed in Dataset
+VARIO TECHNO,Coolant,5,2,Observed in Dataset
+VARIO TECHNO,Engine Oil,28,16,Observed in Dataset
+VARIO TECHNO,Front Brake Pads,7,3,Observed in Dataset
+VARIO TECHNO,Gear Oil,12,4,Observed in Dataset
+VARIO TECHNO,Rear Brake Shoes / Pads,4,1,Observed in Dataset
+VARIO TECHNO,Spark Plug,7,4,Observed in Dataset
+VARIO TECHNO 125 CBS ISS,Air Filter,6,3,Observed in Dataset
+VARIO TECHNO 125 CBS ISS,Battery,3,2,Observed in Dataset
+VARIO TECHNO 125 CBS ISS,Brake Fluid,5,2,Observed in Dataset
+VARIO TECHNO 125 CBS ISS,Coolant,9,5,Observed in Dataset
+VARIO TECHNO 125 CBS ISS,Engine Oil,64,36,Observed in Dataset
+VARIO TECHNO 125 CBS ISS,Front Brake Pads,11,3,Observed in Dataset
+VARIO TECHNO 125 CBS ISS,Gear Oil,26,11,Observed in Dataset
+VARIO TECHNO 125 CBS ISS,Rear Brake Shoes / Pads,14,6,Observed in Dataset
+VARIO TECHNO 125 CBS ISS,Spark Plug,9,6,Observed in Dataset
+VARIO TECHNO 125 FI CBS,Air Filter,16,9,Observed in Dataset
+VARIO TECHNO 125 FI CBS,Battery,6,4,Observed in Dataset
+VARIO TECHNO 125 FI CBS,Coolant,9,5,Observed in Dataset
+VARIO TECHNO 125 FI CBS,Engine Oil,74,49,Observed in Dataset
+VARIO TECHNO 125 FI CBS,Front Brake Pads,16,5,Observed in Dataset
+VARIO TECHNO 125 FI CBS,Gear Oil,17,9,Observed in Dataset
+VARIO TECHNO 125 FI CBS,Rear Brake Shoes / Pads,18,10,Observed in Dataset
+VARIO TECHNO 125 FI CBS,Spark Plug,8,6,Observed in Dataset
+VARIO TECHNO 125 FI ISS,Air Filter,8,3,Observed in Dataset
+VARIO TECHNO 125 FI ISS,Battery,3,3,Observed in Dataset
+VARIO TECHNO 125 FI ISS,Brake Fluid,2,1,Observed in Dataset
+VARIO TECHNO 125 FI ISS,Coolant,15,6,Observed in Dataset
+VARIO TECHNO 125 FI ISS,Engine Oil,82,42,Observed in Dataset
+VARIO TECHNO 125 FI ISS,Front Brake Pads,9,2,Observed in Dataset
+VARIO TECHNO 125 FI ISS,Gear Oil,33,9,Observed in Dataset
+VARIO TECHNO 125 FI ISS,Rear Brake Shoes / Pads,6,4,Observed in Dataset
+VARIO TECHNO 125 FI ISS,Spark Plug,3,2,Observed in Dataset
+VARIO TECHNO 125 FI ISS,Tyres,2,2,Observed in Dataset
+VARIO TECHNO NON CBS,Battery,1,1,Observed in Dataset
+VARIO TECHNO NON CBS,Brake Fluid,7,3,Observed in Dataset
+VARIO TECHNO NON CBS,Coolant,6,3,Observed in Dataset
+VARIO TECHNO NON CBS,Engine Oil,65,38,Observed in Dataset
+VARIO TECHNO NON CBS,Front Brake Pads,9,4,Observed in Dataset
+VARIO TECHNO NON CBS,Gear Oil,26,7,Observed in Dataset
+VARIO TECHNO NON CBS,Rear Brake Shoes / Pads,4,2,Observed in Dataset
+VARIO TECHNO NON CBS,Spark Plug,8,4,Observed in Dataset
+VARIO TECHNO NON CBS,Tyres,7,2,Observed in Dataset
+VERZA,Engine Oil,8,4,Observed in Dataset
+VERZA,Front Brake Pads,5,1,Observed in Dataset
+VERZA,Rear Brake Shoes / Pads,1,1,Observed in Dataset
+VERZA CAST WHEEL,Air Filter,1,1,Observed in Dataset
+VERZA CAST WHEEL,Battery,2,1,Observed in Dataset
+VERZA CAST WHEEL,Coolant,1,1,Observed in Dataset
+VERZA CAST WHEEL,Engine Oil,25,15,Observed in Dataset
+VERZA CAST WHEEL,Front Brake Pads,2,1,Observed in Dataset
+VERZA CAST WHEEL,Gear Oil,2,2,Observed in Dataset
+VERZA CAST WHEEL,Spark Plug,11,5,Observed in Dataset
+VERZA CAST WHEEL,Tyres,1,1,Observed in Dataset
+VERZA SPOKE WHEEL,Brake Fluid,4,1,Observed in Dataset
+VERZA SPOKE WHEEL,Engine Oil,5,2,Observed in Dataset
+VERZA SPOKE WHEEL,Rear Brake Shoes / Pads,4,1,Observed in Dataset
+VERZA SPOKE WHEEL,Spark Plug,9,3,Observed in Dataset
+WIN,Engine Oil,1,1,Observed in Dataset

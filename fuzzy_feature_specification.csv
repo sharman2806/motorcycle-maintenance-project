@@ -1,0 +1,5 @@
+Feature,Type,Range,Linguistic Terms,Data Source,Interpretation
+Component Condition,Input,0-100,"Good, Moderate, Poor",Mechanic Inspection,Higher value means worse condition
+Usage Severity,Input,0-100,"Low, Medium, High",Mechanic Input,Higher value means more severe usage
+History Uncertainty,Input,0-100,"Low, Medium, High",Service History Availability,Higher value means less history available
+Maintenance Priority,Output,0-100,"Low, Medium, High",Mamdani Fuzzy Inference System,Higher value means higher priority

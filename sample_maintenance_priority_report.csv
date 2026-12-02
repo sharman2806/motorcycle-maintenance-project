@@ -1,0 +1,11 @@
+Vehicle_ID,Vehicle_Model,Current_Odometer_KM,Component,Last_Recorded_KM,Recorded_Service_Events,Inspection_Condition,Condition_Value,Usage_Severity,History_Availability,History_Uncertainty,Priority_Score,Priority_Category,Inspection_Input_Source,History_Data_Source
+SYN_BIKE_0001,BEAT SPORTY CBS,46500,Engine Oil,,0,Poor,90,Low,Partial,50,84.44,High,Simulated mechanic input,Synthetic service history
+SYN_BIKE_0001,BEAT SPORTY CBS,46500,Air Filter,,0,Moderate,50,Low,Partial,50,50.0,Medium,Simulated mechanic input,Synthetic service history
+SYN_BIKE_0001,BEAT SPORTY CBS,46500,Tyres,,0,Moderate,50,Low,Partial,50,50.0,Medium,Simulated mechanic input,Synthetic service history
+SYN_BIKE_0001,BEAT SPORTY CBS,46500,Front Brake Pads,,0,Moderate,50,Low,Partial,50,50.0,Medium,Simulated mechanic input,Synthetic service history
+SYN_BIKE_0001,BEAT SPORTY CBS,46500,Rear Brake Shoes / Pads,,0,Moderate,50,Low,Partial,50,50.0,Medium,Simulated mechanic input,Synthetic service history
+SYN_BIKE_0001,BEAT SPORTY CBS,46500,Brake Fluid,,0,Moderate,50,Low,Partial,50,50.0,Medium,Simulated mechanic input,Synthetic service history
+SYN_BIKE_0001,BEAT SPORTY CBS,46500,Battery,,0,Moderate,50,Low,Partial,50,50.0,Medium,Simulated mechanic input,Synthetic service history
+SYN_BIKE_0001,BEAT SPORTY CBS,46500,Gear Oil,35500.0,1,Good,10,Low,Partial,50,15.56,Low,Simulated mechanic input,Synthetic service history
+SYN_BIKE_0001,BEAT SPORTY CBS,46500,Spark Plug,,0,Good,10,Low,Partial,50,15.56,Low,Simulated mechanic input,Synthetic service history
+SYN_BIKE_0001,BEAT SPORTY CBS,46500,Coolant,,0,Good,10,Low,Partial,50,15.56,Low,Simulated mechanic input,Synthetic service history
