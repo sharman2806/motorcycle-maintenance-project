@@ -7,6 +7,12 @@ from skfuzzy import control as ctrl
 import os
 import itertools
 
+st.set_page_config(
+    page_title="Motorcycle Maintenance Prioritization",
+    page_icon="",
+    layout="wide"
+)
+
 DATA_DIR = "."
 
 # Load project datasets
@@ -78,11 +84,7 @@ def calculate_priority(condition_value, usage_value, history_value):
     return round(score, 2), category
 
 # Application interface
-st.set_page_config(
-    page_title="Motorcycle Maintenance Prioritization",
-    page_icon="",
-    layout="wide"
-)
+
 
 st.title("Motorcycle Maintenance Prioritization System")
 st.caption(
