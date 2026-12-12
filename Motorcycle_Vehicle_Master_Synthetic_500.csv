@@ -1,0 +1,501 @@
+Vehicle_ID,Vehicle_Model,Purchase_Date,Current_Odometer_KM,Usage_Severity,History_Availability,Expected_Historical_Visits,Available_Historical_Visits,Data_Source
+SYN_MH_00001,BEAT SPORTY CBS,2022-12-17,47500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00002,BeAT Sporty CBS ISS Deluxe,2022-09-09,41000,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00003,VARIO FI,2021-12-03,36500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00004,NEW VARIO TECHNO PGM FI,2021-07-12,42000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00005,BeAT Sporty CBS ISS Deluxe,2021-12-31,25500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00006,VARIO TECHNO 125 CBS ISS,2022-05-03,35000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00007,GENIO CBS,2021-12-29,29000,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00008,BEAT CW FI MMC,2022-05-22,43500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00009,BeAT Sporty CBS,2021-02-28,24000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00010,VARIO 125 CBS,2022-01-03,60500,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00011,VARIO 125 CBS ISS,2021-07-15,62500,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00012,VARIO 150 MMC,2023-02-21,30000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00013,NEW VARIO 150,2021-02-20,43000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00014,NEW SCOOPY PRESTIGE,2021-03-18,28500,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00015,BeAT Street,2023-04-19,64500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00016,BEAT SPORTY CBS,2022-05-17,33000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00017,BEAT SPORTY CBS,2022-06-07,56000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00018,BEAT FI SW,2021-07-04,52000,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00019,BeAT Sporty CBS,2021-06-26,43500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00020,BEAT SPORTY CBS ISS,2022-07-11,46000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00021,VARIO 125 CBS,2021-08-11,64500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00022,BEAT FI CBS,2021-02-14,44000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00023,VARIO 160 CBS,2023-02-20,45500,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00024,PCX 160 ABS,2021-03-06,58500,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00025,BEAT SPORTY CW,2022-08-29,37000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00026,BEAT STREET,2023-04-01,21500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00027,VARIO FI,2022-05-15,33000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00028,ALL NEW CBR150R,2022-11-20,23000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00029,VARIO 125 CBS,2023-03-28,47000,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00030,REVO FIT,2022-10-06,47500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00031,VARIO 160 ABS,2023-05-22,21000,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00032,NEW PCX 150 ABS,2022-01-12,38500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00033,BeAT Sporty CBS ISS,2021-10-30,51000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00034,NEW PCX 150 CBS,2023-04-03,41500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00035,BEAT SPORTY CW,2021-09-20,23000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00036,PCX 160 ABS,2021-05-07,29500,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00037,NEW VARIO TECHNO PGM FI,2021-02-07,20000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00038,BLADE,2021-03-23,58500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00039,VARIO 150 MMC,2021-11-20,37000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00040,BEAT SPORTY CBS,2022-06-03,44500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00041,VARIO 150 MMC,2022-09-15,49000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00042,REVO FIT,2021-06-17,23500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00043,NEW CB150R STREETFIRE,2023-03-25,28000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00044,VARIO 125 CBS ISS,2022-07-22,55500,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00045,BeAT Sporty CBS,2022-10-13,29000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00046,VARIO 160 ABS,2021-08-17,18500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00047,CBR 150R STD,2021-03-04,30000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00048,NEW VARIO TECHNO PGM FI,2022-06-10,38000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00049,VARIO 125 CBS ISS,2022-11-15,32500,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00050,BEAT SPORTY CW,2021-04-08,35000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00051,BeAT Sporty CBS ISS Deluxe,2022-01-21,38000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00052,BEAT POP CBS ISS,2021-01-05,50000,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00053,PCX160 CBS,2021-08-10,48000,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00054,VARIO 125 CBS MMC,2022-11-22,38500,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00055,NEW PCX 150 CBS,2022-06-04,23000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00056,NEW VARIO TECHNO CBS,2021-01-17,53000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00057,BEAT SPORTY CW,2021-06-24,63000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00058,VARIO 150,2022-05-15,58000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00059,NEW VARIO TECHNO PGM FI,2022-03-29,18000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00060,BeAT Sporty DLX Smart Key,2021-11-05,61500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00061,ALL NEW CB150R STREETFIRE,2023-02-23,41500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00062,NEW VARIO 125 CBS,2023-03-12,44000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00063,GENIO CBS,2021-03-05,24500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00064,BEAT CW FI MMC,2022-04-05,52500,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00065,VARIO TECHNO 125 CBS ISS,2022-07-24,33500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00066,BEAT SPORTY CW,2021-10-18,64500,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00067,NEW PCX 150 ABS,2021-12-05,51000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00068,VARIO 125 CBS,2023-01-09,47000,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00069,BEAT FI CW,2021-10-23,62000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00070,BLADE,2022-12-13,42500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00071,BeAT Sporty CBS ISS Deluxe,2023-03-12,30000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00072,ALL NEW SCOOPY STYLISH,2022-05-27,40000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00073,BEAT STREET,2021-09-23,50500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00074,REVO FIT,2021-02-20,62500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00075,NEW SCOOPY SPORTY,2022-05-25,60500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00076,VARIO 160 CBS,2023-05-24,59500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00077,VARIO 125 CBS ISS SP,2021-03-01,59000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00078,VARIO 150,2022-04-09,32000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00079,VARIO 125 CBS-ISS MMC,2021-06-02,35500,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00080,NEW PCX 150 CBS,2021-03-11,59000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00081,NEW PCX 150 CBS,2023-03-11,52500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00082,BEAT SPORTY CW,2021-09-17,28000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00083,BEAT,2021-05-09,29500,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00084,VARIO 125 CBS ISS,2022-02-08,49500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00085,BEAT SPORTY CBS ISS,2022-10-17,40500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00086,NEW SCOOPY STYLISH,2021-06-21,63500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00087,NEW VARIO TECHNO PGM FI,2021-12-20,49500,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00088,VARIO 150,2021-05-06,37000,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00089,NEW SCOOPY STYLISH,2022-07-13,30000,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00090,NEW VARIO 125 CBS,2021-03-19,42000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00091,NEW SCOOPY PRESTIGE,2023-04-09,54500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00092,SCOOPY ESP,2022-09-11,39500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00093,ADV 160 CBS,2021-05-18,61000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00094,NEW SCOOPY PRESTIGE,2023-06-18,20000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00095,BEAT STREET CBS,2021-02-09,42500,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00096,SCOOPY ENERGETIC,2021-10-30,48500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00097,GENIO CBS ISS,2021-12-06,62500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00098,SCOOPY ESP,2022-10-20,46000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00099,VARIO 150,2022-06-25,55500,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00100,PCX 160 ABS,2021-08-31,18000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00101,BEAT FI SW,2021-04-06,56500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00102,GENIO CBS,2021-05-11,25000,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00103,VARIO 150,2022-04-19,45500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00104,NEW BEAT CAST WHEEL,2023-03-11,41500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00105,BEAT SPORTY CW,2021-03-04,64500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00106,BEAT STREET CBS,2023-03-27,58000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00107,SCOOPY ESP,2021-01-27,31000,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00108,ALL NEW SCOOPY STYLISH,2022-02-18,32500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00109,NEW SCOOPY PRESTIGE,2023-04-25,21000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00110,REVO 110 SPOKE WHEEL,2022-02-04,37500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00111,SCOOPY FI,2021-02-25,24500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00112,BeAT Sporty CBS ISS,2021-07-31,30500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00113,BEAT FI CBS,2021-07-03,56000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00114,VARIO TECHNO 125 FI ISS,2022-03-26,25000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00115,PCX160 CBS,2021-12-17,38000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00116,VARIO 150 SPORTY,2023-05-28,38000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00117,BEAT SPORTY CW,2021-04-16,41000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00118,VARIO 160 CBS,2022-04-18,62500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00119,BeAT Sporty CBS ISS,2022-07-10,54500,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00120,BEAT SPORTY CW,2023-04-17,40000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00121,VARIO 125 CBS,2021-08-13,62000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00122,VARIO FI,2022-04-16,41500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00123,BEAT FI CW,2021-05-17,31000,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00124,VARIO 150 SPORTY,2021-07-20,41500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00125,BEAT POP ESP CW,2022-01-19,22500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00126,BEAT FI CW,2021-03-31,19500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00127,BEAT FI CBS,2022-09-21,24500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00128,SUPRA X 125 R DD,2022-09-29,23000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00129,PCX160 CBS,2021-04-15,32500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00130,VARIO TECHNO NON CBS,2022-02-01,23000,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00131,NEW SCOOPY PRESTIGE,2021-08-21,52000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00132,BEAT FI CBS,2021-05-22,58000,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00133,VARIO TECHNO 125 FI CBS,2021-10-10,29500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00134,NEW PCX 150 CBS,2021-01-07,29500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00135,BeAT Sporty CBS,2021-10-17,35000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00136,NEW VARIO 125 CBS,2022-03-09,35000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00137,VARIO TECHNO 125 CBS ISS,2022-09-23,34500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00138,GENIO CBS ISS,2022-06-08,24000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00139,Genio CBS ISS,2023-05-16,55000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00140,SUPRA X 125 R DD,2021-10-23,59500,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00141,ALL NEW SCOOPY STYLISH,2021-11-02,54500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00142,ALL NEW SCOOPY PLAYFUL,2023-01-24,44000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00143,ADV150 ABS,2022-07-08,42500,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00144,VARIO 160 CBS,2021-07-29,43000,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00145,PCX160 CBS,2021-05-08,29000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00146,BEAT FI CW,2021-07-16,50000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00147,VARIO TECHNO 125 FI ISS,2021-10-25,28000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00148,CB150R STREETFIRE,2021-02-02,54500,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00149,SCOOPY FI,2021-09-16,25500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00150,PCX 160 CBS,2022-06-02,49500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00151,PCX 160 CBS,2021-04-11,35000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00152,BEAT SPORTY CBS,2022-01-18,56500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00153,BEAT SW FI MMC,2022-02-07,22500,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00154,VARIO 125 CBS,2021-06-29,30000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00155,VARIO 125 CBS MMC,2021-01-28,64000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00156,VARIO 125 CBS,2021-03-06,64500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00157,NEW SCOOPY PRESTIGE,2023-01-16,32000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00158,MEGAPRO CW FI,2023-04-26,56500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00159,NEW VARIO 125 CBS,2022-07-04,25500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00160,SCOOPY FI,2023-05-13,59000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00161,BEAT SPORTY CW,2022-09-15,19000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00162,PCX 160 CBS,2023-04-10,34500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00163,BeAT Sporty CBS,2023-02-28,28000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00164,ALL NEW SONIC 150 R,2021-05-28,55500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00165,BeAT Sporty CBS ISS Deluxe,2021-06-27,35000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00166,ALL NEW SCOOPY STYLISH,2021-04-18,31000,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00167,PCX 160 CBS,2023-02-13,36500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00168,BeAT Sporty CBS,2023-05-04,25500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00169,VARIO 150,2022-08-03,50500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00170,NEW SCOOPY STYLISH,2022-05-20,42000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00171,VARIO 150,2022-07-26,40500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00172,VARIO 125 CBS ISS,2023-02-05,25500,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00173,NEW SCOOPY STYLISH,2021-12-07,32500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00174,ADV160 ABS,2023-05-09,35000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00175,ADV150 ABS,2021-01-26,26000,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00176,VARIO 125 CBS,2022-07-08,52000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00177,REVO SW FI,2021-03-07,60000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00178,SCOOPY PRESTIGE,2022-12-25,52000,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00179,NEW SCOOPY STYLISH,2022-01-12,61000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00180,VARIO 150,2022-01-15,55000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00181,BEAT SPORTY CBS ISS DELUXE,2022-09-23,28500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00182,PCX160 CBS,2022-02-05,41500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00183,VARIO 125 CBS,2021-03-08,49500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00184,BLADE,2021-04-19,57500,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00185,BeAT Sporty CBS,2021-01-18,27000,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00186,NEW PCX 150 CBS,2022-04-16,39500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00187,BEAT FI SW,2023-02-09,29000,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00188,STYLO 160 ABS,2022-12-08,18000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00189,VARIO 150,2021-08-24,45500,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00190,BEAT STREET CBS,2021-02-27,19000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00191,NEW PCX 150 ABS,2021-12-15,19000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00192,PCX 160 ABS,2021-10-10,23500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00193,BeAT Sporty CBS ISS Deluxe,2021-08-18,35000,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00194,SPACY CW HELM IN,2023-02-15,63000,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00195,SUPRA FIT D,2021-05-29,59000,Low,Complete,8,8,Synthetic demonstration data
+SYN_MH_00196,NEW BEAT CAST WHEEL,2021-05-06,33500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00197,BEAT SPORTY CW,2022-04-10,33500,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00198,VARIO TECHNO,2022-09-10,43500,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00199,BEAT STREET CBS,2021-08-19,35000,High,Complete,8,8,Synthetic demonstration data
+SYN_MH_00200,REVO FIT,2022-01-29,19500,Medium,Complete,8,8,Synthetic demonstration data
+SYN_MH_00201,NEW SUPRA X 125 FI CW,2021-05-31,56500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00202,BEAT SPORTY CW,2021-07-24,32500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00203,NEW CBR 150R,2023-04-07,49000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00204,NEW PCX 150 ABS,2023-02-21,64000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00205,BeAT Sporty CBS,2022-06-20,41000,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00206,BEAT FI CW,2023-02-12,48000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00207,BEAT STREET,2022-06-01,54000,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00208,VARIO TECHNO 125 FI CBS,2022-05-24,53000,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00209,NEW SCOOPY PRESTIGE,2021-07-21,64500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00210,NEW VARIO 125 CBS-ISS,2021-06-01,51500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00211,VARIO 150,2021-12-20,36000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00212,VARIO 125 CBS,2021-12-10,45500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00213,BeAT Sporty CBS ISS Deluxe,2022-09-21,37000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00214,VARIO 160 CBS,2022-01-03,41000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00215,VARIO 110 CBS,2021-02-15,30000,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00216,CB150 VERZA CW,2023-02-20,44500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00217,PCX,2022-06-04,59500,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00218,BEAT SPORTY CW,2021-06-23,49500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00219,MEGA PRO,2023-02-24,21500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00220,BEAT SPORTY CBS,2022-07-06,42500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00221,BeAT Sporty CBS,2021-12-04,64500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00222,VARIO TECHNO NON CBS,2023-01-07,30500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00223,BEAT SPORTY CW,2021-01-10,43000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00224,CB150R STREETFIRE SPECIAL,2021-02-27,55000,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00225,BeAT Sporty CBS,2022-08-06,31500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00226,VARIO 125 CBS ISS,2023-04-06,42500,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00227,NEW PCX 150 CBS,2021-07-19,38500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00228,VARIO 125 CBS ISS,2021-07-21,57000,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00229,BeAT Sporty CBS,2021-03-07,31500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00230,REVO X,2021-03-02,59000,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00231,NEW SCOOPY SPORTY,2022-09-15,29000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00232,PCX 160 ABS,2022-01-17,28000,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00233,BEAT SPORTY CW,2023-06-03,35000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00234,VARIO 125 CBS,2023-01-01,49000,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00235,BEAT SPORTY CW,2021-05-30,36500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00236,NEW SCOOPY SPORTY,2022-11-08,27500,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00237,BeAT Street,2022-10-04,51500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00238,ADV160 ABS,2021-03-26,31000,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00239,NEW SONIC 150R STANDARD,2021-09-24,55500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00240,VARIO 110 CBS,2022-06-17,56000,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00241,PCX 160 CBS,2023-05-17,23500,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00242,BEAT SPORTY CW,2023-05-25,52500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00243,VARIO 160 CBS,2021-08-05,46500,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00244,BeAT Sporty CBS ISS,2023-04-24,64000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00245,VARIO 125 CBS ISS,2021-11-12,50500,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00246,CB150 VERZA SW,2023-04-06,29000,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00247,SUPRA GTR 150,2021-01-08,34500,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00248,SONIC 150R,2021-12-09,40000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00249,VARIO 125 CBS,2021-10-07,42000,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00250,NEW VARIO 125 CBS,2022-11-26,23000,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00251,NEW SUPRA X 125 CW FI MMC,2022-04-08,37500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00252,VARIO 150,2022-01-27,35500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00253,BEAT SPORTY CW,2022-07-06,39500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00254,NEW VARIO 125 CBS,2021-08-13,41000,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00255,VARIO TECHNO NON CBS,2023-06-06,53500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00256,BeAT Street,2021-12-08,37000,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00257,BEAT STREET CBS,2021-11-30,45000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00258,VARIO 125 CBS ISS,2021-03-31,30500,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00259,SCOOPY,2022-02-01,26000,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00260,VARIO 160 ABS,2023-05-12,26500,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00261,SCOOPY ESP,2023-02-01,21500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00262,BEAT FI CW,2022-10-15,62000,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00263,NEW VARIO TECHNO PGM FI,2022-11-19,44000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00264,BEAT SPORTY CW,2021-02-11,33500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00265,NEW SUPRA X 125 CW FI MMC,2023-04-20,60500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00266,BEAT SPORTY CBS ISS,2022-09-05,24500,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00267,BEAT SPORTY CBS ISS,2022-09-12,57500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00268,VARIO TECHNO NON CBS,2022-09-03,41500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00269,VARIO 125 CBS ISS,2021-09-18,44500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00270,GENIO CBS,2021-08-03,31500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00271,SUPRA X 125 CW MMC,2022-09-04,55500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00272,BEAT SPORTY CBS,2023-02-16,58500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00273,BeAT Sporty CBS,2021-08-23,38500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00274,REVO FIT,2021-11-05,55500,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00275,VARIO 125 CBS,2022-06-05,28500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00276,BeAT Sporty CBS,2022-05-17,26500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00277,BEAT SPORTY CBS,2021-06-14,33500,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00278,BEAT FI CBS,2022-03-14,41000,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00279,SUPRA X 125 SW MMC,2021-09-14,27500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00280,BeAT Sporty CBS ISS Deluxe,2022-08-06,24500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00281,VARIO 125 CBS,2021-10-25,42500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00282,NEW VARIO 150,2021-08-10,53000,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00283,GENIO CBS,2021-07-02,54000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00284,BEAT SPORTY CBS,2022-03-15,49500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00285,BeAT Sporty CBS ISS Deluxe,2022-02-18,43000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00286,BEAT SPORTY CBS,2022-02-21,60500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00287,BEAT SPORTY CBS ISS,2022-07-16,27500,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00288,VARIO 125 CBS ISS,2023-02-24,35000,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00289,PCX 160 ABS,2023-06-18,39000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00290,VARIO 150,2021-06-02,23500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00291,ALL NEW CB150R STREETFIRE,2021-01-31,22500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00292,BEAT SPORTY CBS ISS,2021-02-15,34500,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00293,NEW VARIO 125 CBS-ISS,2021-07-11,50500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00294,ADV 160 CBS,2021-05-23,64000,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00295,ALL NEW SCOOPY SPORTY,2021-08-06,50000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00296,MEGA PRO CW,2022-09-05,63500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00297,PCX 160 CBS,2021-07-20,41500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00298,VARIO 125 CBS,2023-03-08,61000,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00299,VARIO 125 CBS,2022-09-02,50000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00300,BeAT Sporty CBS,2021-08-02,51000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00301,NEW CB150R STREETFIRE,2023-02-20,48000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00302,VARIO 125 CBS,2021-05-04,27500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00303,BEAT SPORTY CBS ISS,2021-03-27,50000,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00304,VARIO 150,2021-01-15,29000,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00305,VARIO 125 CBS,2021-07-06,60500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00306,BeAT Sporty CBS,2022-10-05,44000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00307,SCOOPY FI,2023-06-05,44000,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00308,PCX 160 CBS,2022-02-17,28500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00309,BEAT SPORTY CW,2023-05-22,49500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00310,ALL NEW SCOOPY SPORTY,2021-08-29,49000,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00311,BEAT STREET CBS,2021-09-28,42500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00312,BeAT Sporty CBS ISS Deluxe,2022-08-15,40000,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00313,NEW PCX 150,2022-08-17,53500,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00314,KARISMA 125,2021-05-18,47000,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00315,BEAT SPORTY CW,2022-07-18,57500,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00316,NEW VARIO ESP CBS ISS ADVA,2021-07-28,53000,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00317,STYLO 160 ABS,2022-11-16,39000,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00318,BEAT SPORTY CW,2023-04-11,51000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00319,BeAT Sporty CBS ISS Deluxe,2021-07-20,25000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00320,NEW VARIO 125 CBS ISS,2021-02-03,35000,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00321,NEW VARIO 125 CBS,2021-11-20,55000,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00322,STYLO 160 ABS,2021-02-02,31000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00323,BEAT STREET CBS,2023-01-18,61500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00324,BEAT SW FI MMC,2023-05-23,35000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00325,VARIO 150 MMC,2023-05-04,34000,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00326,GENIO CBS ISS,2022-11-22,25000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00327,VARIO 150,2023-02-13,18000,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00328,BeAT Sporty CBS ISS Deluxe,2021-11-23,50500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00329,PCX 160 CBS,2022-06-12,59000,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00330,NEW SCOOPY PRESTIGE,2023-05-01,30000,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00331,BEAT CW FI MMC,2021-07-04,40500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00332,NEW SCOOPY PRESTIGE,2023-05-19,21500,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00333,BEAT SPORTY CBS ISS,2022-12-04,24500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00334,CB150 VERZA CW,2023-01-22,24500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00335,NEW VARIO 125 CBS,2022-08-30,38500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00336,VARIO 160 ABS,2021-02-13,20000,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00337,VARIO 125 CBS,2021-10-14,39000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00338,NEW SCOOPY STYLISH,2021-10-18,36500,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00339,BEAT CW FI MMC,2022-03-26,54500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00340,BEAT,2023-01-19,40000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00341,SCOOPY ESP,2021-03-13,51500,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00342,VARIO 150,2023-03-18,27500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00343,BeAT Street,2023-03-07,22000,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00344,BEAT SPORTY CBS ISS,2022-05-27,18500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00345,Genio CBS,2021-10-02,35500,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00346,NEW SCOOPY STYLISH,2023-03-08,32500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00347,BEAT FI SW,2022-05-04,49500,Low,Partial,8,6,Synthetic demonstration data
+SYN_MH_00348,BEAT SPORTY CW,2021-11-05,25000,High,Partial,8,6,Synthetic demonstration data
+SYN_MH_00349,VARIO 125 CBS,2021-04-17,46500,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00350,BeAT Street,2021-06-07,48000,Medium,Partial,8,6,Synthetic demonstration data
+SYN_MH_00351,VARIO 125 CBS ISS,2023-02-01,46500,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00352,NEW VARIO 125 CBS,2022-04-30,26500,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00353,BEAT SPORTY CBS ISS,2021-09-16,27500,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00354,SCOOPY STYLISH,2022-11-02,58000,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00355,NEW PCX 150 ABS,2022-05-07,38500,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00356,BeAT Street,2022-09-29,34000,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00357,BEAT POP CBS,2021-07-05,52000,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00358,SCOOPY FI,2022-05-03,54000,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00359,BEAT STREET,2021-03-06,41500,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00360,ALL NEW CBR 150R,2023-01-15,39000,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00361,BEAT SPORTY CBS ISS,2021-07-14,40000,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00362,VARIO 125 CBS,2021-03-24,45500,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00363,BEAT SPORTY CBS,2022-09-13,28500,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00364,PCX 160 ABS,2023-03-11,63000,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00365,PCX 160 CBS,2021-11-11,53500,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00366,CB150R,2021-02-22,47500,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00367,SCOOPY FI,2021-04-19,25500,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00368,VARIO 150,2021-02-04,44000,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00369,NEW SCOOPY STYLISH,2021-12-24,32000,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00370,VARIO 160 CBS,2022-10-07,49500,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00371,ALL NEW SCOOPY STYLISH,2023-04-19,20500,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00372,BeAT Sporty CBS,2022-10-02,24500,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00373,BeAT Sporty CBS,2021-08-06,27500,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00374,NEW VARIO 150,2022-03-10,34000,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00375,SCOOPY FI,2021-08-01,43000,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00376,REVO FIT,2021-03-05,46500,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00377,NEW SCOOPY STYLISH,2022-02-08,58500,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00378,VARIO 160 CBS,2022-10-28,18000,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00379,BEAT SW FI MMC,2022-01-02,28500,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00380,BeAT Sporty CBS ISS Deluxe,2021-02-27,58500,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00381,NEW VARIO 150,2021-02-23,53500,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00382,BeAT Sporty CBS ISS,2021-01-05,61500,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00383,BeAT Sporty CBS ISS Deluxe,2023-03-19,27500,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00384,BEAT POP CBS,2022-04-11,21500,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00385,NEW SCOOPY FI,2022-05-11,52500,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00386,BEAT CBS FI MMC,2021-09-18,56000,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00387,BeAT Sporty CBS,2023-02-01,27500,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00388,BeAT Sporty CBS ISS Deluxe,2022-05-29,43500,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00389,NEW SCOOPY SPORTY,2022-05-03,48500,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00390,REVO FIT FI,2023-04-30,59000,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00391,NEW BEAT CAST WHEEL,2022-01-14,44500,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00392,VARIO 125 CBS,2021-01-08,64000,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00393,GENIO CBS,2021-08-09,45000,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00394,REVO FIT,2021-02-01,31500,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00395,BeAT Sporty CBS ISS Deluxe,2021-10-27,26500,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00396,NEW SONIC 150R STANDARD,2022-02-13,23500,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00397,SCOOPY FI,2021-12-31,49000,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00398,NEW PCX 150 CBS,2021-07-25,39000,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00399,REVO FIT,2022-05-18,26000,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00400,REVO X,2021-09-27,36000,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00401,BeAT Sporty CBS,2021-03-21,44500,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00402,BeAT Street,2022-03-01,28500,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00403,VARIO 125 CBS ISS,2022-03-07,48000,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00404,ALL NEW SCOOPY STYLISH,2022-05-14,43500,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00405,NEW VARIO TECHNO PGM FI,2022-11-30,32000,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00406,PCX 160 CBS,2022-09-18,54000,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00407,BeAT Sporty CBS ISS,2022-02-11,58000,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00408,BEAT STREET CBS,2021-09-03,30000,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00409,BLADE,2022-07-01,49000,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00410,VARIO TECHNO NON CBS,2021-12-09,44500,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00411,BEAT FI SW,2022-07-25,62500,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00412,BEAT STREET CBS,2022-02-11,27000,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00413,BEAT SPORTY CW,2022-07-13,45500,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00414,BeAT Street,2023-03-18,18000,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00415,VARIO 150,2021-09-14,50000,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00416,VARIO 150 MMC,2021-11-12,43000,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00417,BEAT SPORTY CBS ISS,2023-04-19,42500,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00418,SCOOPY,2021-10-09,30500,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00419,BeAT Sporty CBS,2022-02-20,47500,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00420,GENIO CBS ISS,2021-02-12,56500,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00421,VARIO 125 CBS,2021-06-15,49000,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00422,NEW VARIO 125 CBS ISS,2022-03-03,29500,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00423,BEAT SPORTY CW,2022-10-22,61500,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00424,BEAT SPORTY CW,2022-08-20,27500,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00425,BEAT SPORTY CW,2022-03-16,60500,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00426,NEW VARIO 125 CBS,2021-04-28,39500,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00427,NEW SCOOPY PRESTIGE,2021-10-25,51500,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00428,NEW SCOOPY FI,2021-09-03,25000,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00429,BEAT SPORTY CW,2023-02-07,64500,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00430,CB150R,2022-10-22,49000,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00431,NEW SCOOPY SPORTY,2023-05-09,25500,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00432,VARIO TECHNO 125 FI ISS,2022-06-23,43000,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00433,VARIO 150 MMC,2021-12-17,53000,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00434,CB150R STREETFIRE,2022-02-16,49500,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00435,SUPRA X 125 SW MMC,2021-05-22,49500,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00436,NEW VARIO 150,2023-03-18,19000,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00437,BEAT SPORTY CBS,2022-06-21,31500,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00438,BeAT Sporty CBS,2021-09-03,52000,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00439,NEW PCX 150 CBS,2023-04-25,42500,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00440,BeAT Street,2022-08-14,58000,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00441,ALL NEW SCOOPY STYLISH,2022-06-28,29000,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00442,BEAT SPORTY CBS,2021-08-25,22000,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00443,BEAT,2022-08-31,61000,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00444,BEAT FI SW,2021-10-12,45000,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00445,ADV150 CBS,2022-02-20,57000,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00446,BeAT Sporty CBS,2021-04-27,39500,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00447,NEW SCOOPY PRESTIGE,2021-12-01,26000,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00448,VARIO TECHNO NON CBS,2022-01-05,32000,Medium,Partial,8,5,Synthetic demonstration data
+SYN_MH_00449,ADV160 ABS,2023-01-22,57000,High,Partial,8,5,Synthetic demonstration data
+SYN_MH_00450,BeAT Sporty CBS ISS Deluxe,2021-08-03,62000,Low,Partial,8,5,Synthetic demonstration data
+SYN_MH_00451,NEW VARIO 125 CBS,2023-03-17,21000,Medium,Missing,8,0,Synthetic demonstration data
+SYN_MH_00452,VARIO 150,2022-07-04,43500,Medium,Missing,8,0,Synthetic demonstration data
+SYN_MH_00453,VARIO 125 CBS ISS,2023-02-18,53500,Medium,Missing,8,0,Synthetic demonstration data
+SYN_MH_00454,BEAT SPORTY CW,2021-09-21,37500,Medium,Missing,8,0,Synthetic demonstration data
+SYN_MH_00455,BEAT SPORTY CBS,2023-02-02,34000,Low,Missing,8,0,Synthetic demonstration data
+SYN_MH_00456,BeAT Sporty CBS ISS Deluxe,2023-02-18,26000,Low,Missing,8,0,Synthetic demonstration data
+SYN_MH_00457,BEAT SPORTY CW,2021-09-07,40000,Medium,Missing,8,0,Synthetic demonstration data
+SYN_MH_00458,BEAT FI CBS,2022-11-03,55000,High,Missing,8,0,Synthetic demonstration data
+SYN_MH_00459,GENIO CBS,2022-07-19,46500,High,Missing,8,0,Synthetic demonstration data
+SYN_MH_00460,VARIO TECHNO NON CBS,2022-11-18,48000,Low,Missing,8,0,Synthetic demonstration data
+SYN_MH_00461,SCOOPY FI,2021-09-16,45500,Low,Missing,8,0,Synthetic demonstration data
+SYN_MH_00462,BEAT SPORTY CW,2021-04-24,52500,Medium,Missing,8,0,Synthetic demonstration data
+SYN_MH_00463,SUPRA X 125 CW,2021-02-10,21500,Medium,Missing,8,0,Synthetic demonstration data
+SYN_MH_00464,ALL NEW SCOOPY SPORTY,2022-11-04,20000,Medium,Missing,8,0,Synthetic demonstration data
+SYN_MH_00465,BEAT SPORTY CW,2022-01-30,35000,High,Missing,8,0,Synthetic demonstration data
+SYN_MH_00466,ALL NEW SCOOPY STYLISH,2022-01-30,26500,Medium,Missing,8,0,Synthetic demonstration data
+SYN_MH_00467,GENIO CBS ISS,2022-05-07,64500,Medium,Missing,8,0,Synthetic demonstration data
+SYN_MH_00468,VARIO 150,2023-01-23,49000,Medium,Missing,8,0,Synthetic demonstration data
+SYN_MH_00469,BEAT SPORTY CBS,2021-07-16,54000,Medium,Missing,8,0,Synthetic demonstration data
+SYN_MH_00470,NEW PCX 150 CBS,2021-03-21,33000,Medium,Missing,8,0,Synthetic demonstration data
+SYN_MH_00471,BEAT SPORTY CBS ISS,2022-12-06,26000,Low,Missing,8,0,Synthetic demonstration data
+SYN_MH_00472,SCOOPY FASHION,2021-03-03,50500,Medium,Missing,8,0,Synthetic demonstration data
+SYN_MH_00473,BeAT Sporty CBS,2022-05-02,31000,Medium,Missing,8,0,Synthetic demonstration data
+SYN_MH_00474,BeAT Sporty CBS,2023-06-01,36000,Medium,Missing,8,0,Synthetic demonstration data
+SYN_MH_00475,BEAT STREET CBS,2022-04-26,22000,Medium,Missing,8,0,Synthetic demonstration data
+SYN_MH_00476,BEAT SPORTY CW,2021-01-26,32000,Low,Missing,8,0,Synthetic demonstration data
+SYN_MH_00477,NEW BEAT CAST WHEEL,2022-10-13,55000,Medium,Missing,8,0,Synthetic demonstration data
+SYN_MH_00478,GENIO CBS ISS,2023-04-16,63500,Low,Missing,8,0,Synthetic demonstration data
+SYN_MH_00479,BEAT SPORTY CBS ISS,2023-04-29,33500,Low,Missing,8,0,Synthetic demonstration data
+SYN_MH_00480,BEAT SPORTY CBS,2021-03-04,40000,Low,Missing,8,0,Synthetic demonstration data
+SYN_MH_00481,NEW CB150R STREETFIRE,2022-08-31,61500,High,Missing,8,0,Synthetic demonstration data
+SYN_MH_00482,SUPRA X 125 CW MMC,2022-10-17,27000,Low,Missing,8,0,Synthetic demonstration data
+SYN_MH_00483,NEW VARIO TECHNO PGM FI,2021-02-01,34000,High,Missing,8,0,Synthetic demonstration data
+SYN_MH_00484,BEAT SPORTY CW,2022-08-09,39000,Medium,Missing,8,0,Synthetic demonstration data
+SYN_MH_00485,PCX 150,2021-01-31,20000,Low,Missing,8,0,Synthetic demonstration data
+SYN_MH_00486,REVO FIT,2021-05-22,63000,Low,Missing,8,0,Synthetic demonstration data
+SYN_MH_00487,ALL NEW SCOOPY STYLISH,2023-03-03,63500,Medium,Missing,8,0,Synthetic demonstration data
+SYN_MH_00488,BeAT Sporty CBS ISS Deluxe,2022-05-24,48500,Medium,Missing,8,0,Synthetic demonstration data
+SYN_MH_00489,BEAT CW FI MMC,2021-01-09,52500,Low,Missing,8,0,Synthetic demonstration data
+SYN_MH_00490,BEAT SPORTY CW,2021-04-21,24500,High,Missing,8,0,Synthetic demonstration data
+SYN_MH_00491,SCOOPY ESP,2022-03-07,39000,Low,Missing,8,0,Synthetic demonstration data
+SYN_MH_00492,VARIO TECHNO 125 CBS ISS,2022-12-04,61500,High,Missing,8,0,Synthetic demonstration data
+SYN_MH_00493,NEW PCX 150 CBS,2021-05-30,37500,High,Missing,8,0,Synthetic demonstration data
+SYN_MH_00494,NEW SCOOPY PRESTIGE,2021-04-15,26500,Medium,Missing,8,0,Synthetic demonstration data
+SYN_MH_00495,GENIO CBS ISS,2022-11-21,28500,High,Missing,8,0,Synthetic demonstration data
+SYN_MH_00496,BeAT Street,2022-03-01,48000,Medium,Missing,8,0,Synthetic demonstration data
+SYN_MH_00497,VARIO 150,2021-12-30,38500,Medium,Missing,8,0,Synthetic demonstration data
+SYN_MH_00498,VARIO 125 CBS,2021-02-12,63500,High,Missing,8,0,Synthetic demonstration data
+SYN_MH_00499,VARIO 125 CBS MMC,2021-10-07,52500,Low,Missing,8,0,Synthetic demonstration data
+SYN_MH_00500,NEW SCOOPY PRESTIGE,2021-01-27,57500,Low,Missing,8,0,Synthetic demonstration data

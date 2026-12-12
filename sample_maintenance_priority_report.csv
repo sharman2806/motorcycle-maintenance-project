@@ -1,0 +1,11 @@
+Vehicle_ID,Vehicle_Model,Current_Odometer_KM,Component,Last_Recorded_KM,Distance_Since_Last_Service_KM,Service_Interval_Reference_KM,Service_Gap_Ratio,Recorded_Service_Events,History_Status,History_Coverage_Percent,History_Uncertainty,Inspection_Condition,Condition_Value,Usage_Severity,Usage_Value,Priority_Score,Priority_Category,Inspection_Input_Source,History_Data_Source
+SYN_MH_00001,BEAT SPORTY CBS,47500,Engine Oil,42505.0,4995.0,3000.0,83.25,5,Complete,100.0,10,Moderate,50,Medium,50,84.44,High,Simulated notebook demonstration,Synthetic service history
+SYN_MH_00001,BEAT SPORTY CBS,47500,Rear Brake Shoes/Pads,,,,100.0,0,Complete,100.0,90,Moderate,50,Medium,50,84.44,High,Simulated notebook demonstration,Synthetic service history
+SYN_MH_00001,BEAT SPORTY CBS,47500,Battery,,,,100.0,0,Complete,100.0,90,Moderate,50,Medium,50,84.44,High,Simulated notebook demonstration,Synthetic service history
+SYN_MH_00001,BEAT SPORTY CBS,47500,Front Brake Pads,,,,100.0,0,Complete,100.0,90,Moderate,50,Medium,50,84.44,High,Simulated notebook demonstration,Synthetic service history
+SYN_MH_00001,BEAT SPORTY CBS,47500,Brake Fluid,,,,100.0,0,Complete,100.0,90,Poor,90,Medium,50,84.44,High,Simulated notebook demonstration,Synthetic service history
+SYN_MH_00001,BEAT SPORTY CBS,47500,Gear Oil,32068.0,15432.0,6000.0,100.0,2,Complete,100.0,10,Good,10,Medium,50,50.0,Medium,Simulated notebook demonstration,Synthetic service history
+SYN_MH_00001,BEAT SPORTY CBS,47500,Air Filter,21631.0,25869.0,12000.0,100.0,1,Complete,100.0,10,Good,10,Medium,50,50.0,Medium,Simulated notebook demonstration,Synthetic service history
+SYN_MH_00001,BEAT SPORTY CBS,47500,Spark Plug,,,,100.0,0,Complete,100.0,90,Good,10,Medium,50,50.0,Medium,Simulated notebook demonstration,Synthetic service history
+SYN_MH_00001,BEAT SPORTY CBS,47500,Coolant,,,,100.0,0,Complete,100.0,90,Good,10,Medium,50,50.0,Medium,Simulated notebook demonstration,Synthetic service history
+SYN_MH_00001,BEAT SPORTY CBS,47500,Tyres,,,,100.0,0,Complete,100.0,90,Good,10,Medium,50,50.0,Medium,Simulated notebook demonstration,Synthetic service history
