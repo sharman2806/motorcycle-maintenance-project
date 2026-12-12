@@ -1,0 +1,6 @@
+Feature,Type,Range,Linguistic Terms,Data Source,Interpretation
+Component Condition,Input,0-100,"Good, Moderate, Poor",Mechanic physical inspection,Higher value means worse observed condition
+Usage Severity,Input,0-100,"Low, Medium, High",Customer / mechanic input,Higher value means more severe usage
+History Uncertainty,Input,0-100,"Low, Medium, High",Automatically calculated from available versus expected service visits,Higher value means less complete service history
+Service Gap / Interval Ratio,Input,0-100,"Low, Medium, High","Current odometer, last component service odometer and interval reference",Higher value means service gap is larger relative to the reference interval
+Maintenance Priority,Output,0-100,"Low, Medium, High",Four-input Mamdani Fuzzy Inference System,Higher value means higher maintenance priority

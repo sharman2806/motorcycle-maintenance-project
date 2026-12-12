@@ -1,0 +1,7 @@
+Scenario,Condition,Usage,History,Service_Gap,Expected,Score,Actual,Pass
+"Good condition, low usage, complete history, low service gap",10,10,10,10,Low,15.56,Low,True
+"Moderate condition, medium usage, partial history, medium gap",50,50,50,50,Medium,50.0,Medium,True
+Poor condition,90,10,10,10,High,84.44,High,True
+Good condition with high usage,10,90,10,10,Medium,50.0,Medium,True
+Moderate condition with missing history,50,50,90,50,High,84.44,High,True
+Good condition but high service gap,10,10,10,90,Medium,50.0,Medium,True
